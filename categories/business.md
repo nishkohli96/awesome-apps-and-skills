@@ -37,6 +37,11 @@ _Customer support, data, analytics, email delivery and operations tools for runn
   🏷 `email-api` `smtp` `transactional-email` `developer-tools`<br>
   💰 freemium
 
+- **[FairValid](https://fairvalid.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Verify single emails or CSV lists, preserve original columns, and find verified work emails with FairMatch.<br>
+  🏷 `email-verification` `lead-generation` `api` `mcp`<br>
+  💰 freemium
+
 ## Starting & Running a Business
 
 - **[Durable](https://durable.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
