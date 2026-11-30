@@ -56,6 +56,10 @@ _Tools and skills for SEO audits, content strategy and growth._
 
 ## AI Directories
 
+- **[AI Agency Search](https://aiagencysearch.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Directory of AI agencies searchable by service, US city and industry, with a free listing form for agencies.<br>
+  🏷 `ai-directory` `ai-agencies` `b2b-services`<br>
+  💰 freemium
 - **[MeetNewAI](https://meetnewai.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free bilingual directory of AI tools, AI games and MCP servers, organized by the job to get done.<br>
   🏷 `ai-directory` `mcp` `discovery` `bilingual`<br>
