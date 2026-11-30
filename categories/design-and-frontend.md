@@ -33,6 +33,10 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   Collaborative whiteboard for hand-drawn style diagrams.<br>
   🏷 `diagrams` `whiteboard`<br>
   💰 free
+- **[Kite](https://kite.new)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Design canvas where Claude, Cursor or Codex draw editable frames, text and components over a hosted MCP server, in the same file your team edits.<br>
+  🏷 `ui-design` `design-tools` `mcp` `collaboration`<br>
+  💰 freemium
 - **[Lovart](https://www.lovart.ai/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI design agent that turns a conversation into logos, posters, packaging, social content and video ads.<br>
   🏷 `ai-design` `branding` `graphic-design` `ai-agent`<br>
