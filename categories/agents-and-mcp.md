@@ -140,6 +140,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `phone-calls` `voice-agents` `ai-agents`<br>
   💰 paid<br>
   🔗 [mcp](https://api.voygr.tech/mcp)
+- **[RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server: US restaurants and bars 1-6 months before they open, scored from public liquor, permit and business filings.<br>
+  🏷 `mcp` `leads` `restaurants` `public-records`<br>
+  💰 freemium<br>
+  🔗 [docs](https://restosignals.com/docs)
 - **[Scrapling](https://github.com/D4Vinci/Scrapling)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Python web scraping framework for everything from a single request to a full crawl, with stealth fetching and a built-in MCP server.<br>
   🏷 `web-scraping` `crawler` `mcp` `python`<br>
