@@ -37,6 +37,13 @@ _Customer support, data, analytics, email delivery and operations tools for runn
   🏷 `email-api` `smtp` `transactional-email` `developer-tools`<br>
   💰 freemium
 
+## Project Management
+
+- **[Plane](https://plane.so/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source project management for teams and AI agents, with issues, sprints, docs and dashboards. Runs in the cloud or self-hosted.<br>
+  🏷 `project-management` `issue-tracking` `self-hosted` `open-source`<br>
+  💰 freemium
+
 ## Starting & Running a Business
 
 - **[Durable](https://durable.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>

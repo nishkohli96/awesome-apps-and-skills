@@ -23,6 +23,13 @@ _Skills, MCP servers, apps, browser developer utilities and starter templates fo
   Eleven free Claude skills that reverse-engineer, rebuild, test and launch a clone of any app.<br>
   🏷 `claude-skills` `app-clone` `reverse-engineering`
 
+## AI App Builders
+
+- **[Dyad](https://www.dyad.sh/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Local, open-source desktop app builder that turns prompts into full-stack web apps with the AI models you choose. You keep the code.<br>
+  🏷 `ai-app-builder` `local-first` `vibe-coding` `open-source`<br>
+  💰 freemium
+
 ## Browser Developer Utilities
 
 - **[BestJSON](https://bestjson.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>

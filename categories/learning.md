@@ -13,6 +13,20 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Free online courses with certificates and diplomas across IT, health, business and more, with an app for offline learning.<br>
   🏷 `courses` `certificates` `online-learning` `upskilling`<br>
   💰 freemium
+- **[Awesome](https://github.com/sindresorhus/awesome)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  The original index of community-curated "awesome" lists on programming, platforms, tools and many other topics.<br>
+  🏷 `awesome-list` `curated-list` `programming` `resources`
+- **[Awesome Python](https://awesome-python.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Curated, categorized list of Python libraries, frameworks and tools that answers which one to use for a given task.<br>
+  🏷 `python` `awesome-list` `libraries` `resources`<br>
+  💰 free
+- **[Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  Collection of step-by-step tutorials for learning programming by rebuilding technologies from scratch, such as databases, Git, Docker and compilers.<br>
+  🏷 `programming` `tutorials` `from-scratch` `learning`
+- **[Free Programming Books](https://github.com/EbookFoundation/free-programming-books)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  Large community-maintained list of free programming books, courses and other learning resources in many languages.<br>
+  🏷 `programming` `free-books` `courses` `learning`<br>
+  🔗 [demo](https://ebookfoundation.github.io/free-programming-books/)
 - **[Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
   Official code for the O'Reilly book, with notebooks for every example on how LLMs work and how to use them.<br>
   🏷 `llm` `book` `notebooks` `learning`
@@ -20,6 +34,9 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Free course that takes you from beginner to building AI agents, with hands-on units, assignments and a certificate.<br>
   🏷 `ai-agents` `course` `huggingface` `learning`<br>
   💰 free
+- **[System Design Primer](https://github.com/donnemartin/system-design-primer)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  Study guide for designing large-scale systems and preparing for system design interviews, with worked examples and Anki flashcards.<br>
+  🏷 `system-design` `interview-prep` `scalability` `learning`
 
 ## Learning Tools
 
@@ -37,6 +54,10 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Open-source multi-agent interactive classroom that turns a topic into a guided, interactive AI learning session.<br>
   🏷 `ai-classroom` `education` `multi-agent` `self-hosted`<br>
   🔗 [demo](https://open.maic.chat/)
+- **[roadmap.sh](https://roadmap.sh/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Community-driven roadmaps, guides, courses and project ideas that help developers choose a path and learn the skills for it.<br>
+  🏷 `roadmaps` `developer-career` `guides` `learning`<br>
+  💰 freemium
 - **[StudyArena](https://studyarena.com)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Compare three anonymous AI answers to a study question, vote, then reveal the models. Free account required.<br>
   🏷 `education` `ai` `learning`<br>
