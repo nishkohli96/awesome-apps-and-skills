@@ -4,6 +4,10 @@ _Customer support, CRM, data, analytics, email delivery and operations tools for
 
 ## CRM
 
+- **[Frappe CRM](https://frappe.io/crm)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source CRM for leads, deals, email and WhatsApp with unlimited users. Self-host or use the cloud.<br>
+  🏷 `crm` `sales` `self-hosted` `open-source`<br>
+  💰 freemium
 - **[Twenty](https://twenty.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source CRM and Salesforce alternative with custom objects, built to work with AI. Use the paid cloud or self-host the core for free.<br>
   🏷 `crm` `sales` `self-hosted` `open-source`<br>

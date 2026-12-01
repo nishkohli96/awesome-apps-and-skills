@@ -62,6 +62,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[EffectCraft](https://github.com/storytold/effectcraft)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source motion graphics and compositing app written in Rust, a clean-room take on After Effects.<br>
   🏷 `motion-graphics` `compositing` `rust` `video`
+- **[explainroo](https://www.explainroo.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Open-source tool that lets your AI agent make narrated explainer and product demo videos locally.<br>
+  🏷 `explainer-video` `product-demo` `ai-agents` `open-source`
 - **[Friction](https://friction.graphics/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source desktop motion graphics app for creating vector and raster animations for web and video. Exports animated SVG, and is built in C++ with Skia and Qt.<br>
   🏷 `motion-graphics` `animation` `vector` `svg` `open-source`
@@ -104,6 +107,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[text-to-lottie](https://github.com/diffusionstudio/lottie)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Open-source skill and player that lets coding agents generate production-ready Lottie animations from text prompts, SVGs and screenshots.<br>
   🏷 `lottie` `animation` `text-to-animation` `claude-skills`
+- **[video-director](https://github.com/win4r/video-director)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skill for planning, building and QA-checking videos rendered from code (HTML or Canvas to MP4).<br>
+  🏷 `motion-graphics` `video-rendering` `explainer-video` `claude-skills`
 - **[vox-ai-motion-graphics-generator](https://github.com/Anil-matcha/vox-ai-motion-graphics-generator)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Agent skill that turns a topic into a Vox-style paper-collage explainer video, automating script, keyframes, animation, voice-over, music and captions. Needs a MuAPI key and ffmpeg.<br>
   🏷 `explainer-video` `motion-graphics` `ai-video` `claude-skills`
