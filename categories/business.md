@@ -1,6 +1,13 @@
 # 💼 Business
 
-_Customer support, data, analytics, email delivery and operations tools for running a business._
+_Customer support, CRM, data, analytics, email delivery and operations tools for running a business._
+
+## CRM
+
+- **[Twenty](https://twenty.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source CRM and Salesforce alternative with custom objects, built to work with AI. Use the paid cloud or self-host the core for free.<br>
+  🏷 `crm` `sales` `self-hosted` `open-source`<br>
+  💰 freemium
 
 ## Customer Support
 
@@ -36,6 +43,10 @@ _Customer support, data, analytics, email delivery and operations tools for runn
   Transactional email API and SMTP relay with domain authentication, webhooks and analytics. Currently in early access.<br>
   🏷 `email-api` `smtp` `transactional-email` `developer-tools`<br>
   💰 freemium
+- **[listmonk](https://listmonk.app/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Open-source, self-hosted newsletter and mailing list manager with analytics and transactional email.<br>
+  🏷 `newsletter` `mailing-list` `self-hosted` `open-source`<br>
+  🔗 [demo](https://demo.listmonk.app/)
 
 ## Project Management
 

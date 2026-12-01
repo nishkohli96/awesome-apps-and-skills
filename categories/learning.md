@@ -27,6 +27,9 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Large community-maintained list of free programming books, courses and other learning resources in many languages.<br>
   🏷 `programming` `free-books` `courses` `learning`<br>
   🔗 [demo](https://ebookfoundation.github.io/free-programming-books/)
+- **[GenAI Agents](https://github.com/NirDiamant/GenAI_Agents)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  50+ tutorials and code examples for building generative AI agents, from simple chatbots to multi-agent systems. Noncommercial license.<br>
+  🏷 `ai-agents` `tutorials` `generative-ai` `multi-agent`
 - **[Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
   Official code for the O'Reilly book, with notebooks for every example on how LLMs work and how to use them.<br>
   🏷 `llm` `book` `notebooks` `learning`

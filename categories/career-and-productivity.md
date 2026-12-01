@@ -33,6 +33,10 @@ _Resume, job search and personal productivity resources._
   Free, open-source resume builder with templates, PDF and Word downloads, no ads and no paywall. You can also self-host it.<br>
   🏷 `resume` `cv` `resume-builder` `open-source` `self-hosted`<br>
   💰 free
+- **[Remote In Tech](https://remoteintech.company/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Community-maintained directory of remote-friendly tech companies, with careers links and region filters.<br>
+  🏷 `remote-jobs` `job-search` `companies`<br>
+  💰 free
 
 ## Productivity
 

@@ -22,6 +22,9 @@ _Skills, MCP servers, apps, browser developer utilities and starter templates fo
 - **[replica-skill](https://github.com/Jakeschincariol/replica-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that reverse-engineer, rebuild, test and launch a clone of any app.<br>
   🏷 `claude-skills` `app-clone` `reverse-engineering`
+- **[Token Optimizer](https://github.com/alexgreensh/token-optimizer)** <img align="absmiddle" alt="plugin" src="https://img.shields.io/badge/plugin-bf3989?style=flat-square"><br>
+  Plugin for Claude Code, Codex and other agents that cuts wasted context tokens, survives compaction and tracks cost. Noncommercial license.<br>
+  🏷 `token-saving` `context-engineering` `claude-code` `cost-tracking`
 
 ## AI App Builders
 
