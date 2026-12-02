@@ -14,6 +14,10 @@ _Research, data analysis, prediction and knowledge-base tooling._
 - **[Joplin](https://joplinapp.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source, privacy-focused note-taking app with sync across Windows, macOS, Linux, Android and iOS.<br>
   🏷 `notes` `note-taking` `sync` `privacy` `open-source`
+- **[LocArk](https://locark.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Local encrypted workspace for Markdown notes, password records and Inbox; boards and mind maps require Pro. macOS, Windows, iOS and Android.<br>
+  🏷 `notes` `markdown` `local-first` `privacy`<br>
+  💰 freemium
 - **[Obsidian](https://obsidian.md/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Note-taking app that stores linked notes as local Markdown files, with plugins, graph view and canvas.<br>
   🏷 `note-taking` `markdown` `pkm` `knowledge-base`<br>
