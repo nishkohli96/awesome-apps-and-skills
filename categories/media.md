@@ -53,6 +53,10 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[bang-motion](https://github.com/bangtutorial/bang-motion)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Agent skill for browser motion graphics: openers, promos, product demos, kinetic typography and explainers built as a single HTML file that plays like video. Works with Claude Code, Codex, Gemini CLI and Cursor.<br>
   🏷 `motion-graphics` `kinetic-typography` `explainer` `claude-skills`
+- **[brag](https://github.com/latent-spaces/brag)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Agent skill that turns the project you built into a short launch video with music, motion and share copy.<br>
+  🏷 `launch-video` `motion-graphics` `claude-skills`<br>
+  🔗 [demo](https://latent-spaces.github.io/brag/)
 - **[Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase)** <img align="absmiddle" alt="starter" src="https://img.shields.io/badge/starter-7d5ba6?style=flat-square"><br>
   Starter kit for animating hand-painted cartoons with Claude, using p5.js and p5.brush, the Clawd character with 31 acted emotions, and a guide for the model.<br>
   🏷 `animation` `p5js` `claude-code` `cartoon`
@@ -90,6 +94,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[OpenToonz](https://opentoonz.github.io/e/index.html)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source software for producing 2D animation, based on the Toonz software that Studio Ghibli used for years. Free for commercial and non-commercial projects.<br>
   🏷 `2d-animation` `animation-production` `open-source` `desktop`
+- **[Pencil2D](https://www.pencil2d.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Free open-source app for 2D hand-drawn animation with raster and vector layers, on Windows, macOS, Linux and FreeBSD.<br>
+  🏷 `2d-animation` `drawing` `open-source`
 - **[Prompt Motion](https://prompt-motion.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Gallery of motion videos made with Claude, with the prompts and skills behind each one, plus customizable templates.<br>
   🏷 `motion-design` `prompts` `video` `gallery`<br>

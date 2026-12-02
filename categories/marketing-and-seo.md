@@ -56,6 +56,9 @@ _Tools and skills for SEO audits, content strategy and growth._
   Social media management tool for scheduling posts, managing multiple accounts, collaborating and tracking performance.<br>
   🏷 `social-media` `scheduling` `analytics` `content`<br>
   💰 freemium
+- **[Sellbird](https://github.com/ethanplusai/sellbird)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Self-hosted cold outreach run from Claude or Codex: finds leads, checks emails, drafts and sends once you approve.<br>
+  🏷 `outreach` `lead-generation` `cold-email` `ai-agents`
 - **[whale-skill](https://github.com/Jakeschincariol/whale-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude skills to get paying customers before launch: market research, demo, pitch and pre-sale.<br>
   🏷 `sales` `pre-sales` `go-to-market` `claude-skills`
