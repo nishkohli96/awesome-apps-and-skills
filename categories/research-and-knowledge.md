@@ -31,6 +31,9 @@ _Research, data analysis, prediction and knowledge-base tooling._
 - **[Consensus](https://consensus.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI academic search engine for finding, organizing and analyzing peer-reviewed research.<br>
   🏷 `academic-search` `research` `papers` `ai-search`
+- **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skills for day-trading research: chart scanning, news tracking, setup replays, paper trading by default.<br>
+  🏷 `day-trading` `stocks` `market-analysis` `claude-skills`
 - **[EarlyLore](https://earlylore.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Validate a product idea against real software competitors, demand, pricing and acquisition signals before you build.<br>
   🏷 `market-research` `competitor-analysis` `idea-validation` `saas`<br>

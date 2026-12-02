@@ -11,6 +11,10 @@ _Create, edit, store and share documents, slides, PDFs and files._
   Open-source DocuSign alternative for sending, signing and managing documents with templates and workflows. Use the hosted app or self-host it.<br>
   🏷 `e-signature` `documents` `self-hosted` `open-source`<br>
   💰 freemium
+- **[Papermark](https://www.papermark.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source DocSend alternative for sharing documents and data rooms with page-by-page analytics.<br>
+  🏷 `document-sharing` `data-room` `analytics` `open-source`<br>
+  💰 freemium
 - **[Presenton](https://presenton.ai/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI presentation maker that turns prompts and documents into editable PPTX or PDF decks. Use the cloud app, self-host the open-source version or automate it through the API.<br>
   🏷 `slides` `presentations` `pptx` `open-source` `api`<br>
