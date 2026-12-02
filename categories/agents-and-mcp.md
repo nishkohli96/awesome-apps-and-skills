@@ -40,12 +40,18 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
 
 ## Memory & Context
 
+- **[Alter Ego](https://cloudalterego.cafeboon.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Logs questions automatically in your cloud for Claude, ChatGPT, Gemini and any AI chat with MCP, without account instructions.<br>
+  🏷 `ai-memory` `mcp` `context` `cloud-storage`
 - **[claude-mem](https://github.com/thedotmack/claude-mem)** <img align="absmiddle" alt="plugin" src="https://img.shields.io/badge/plugin-bf3989?style=flat-square"><br>
   Plugin that captures what your coding agent does, compresses it and injects relevant context into future sessions.<br>
   🏷 `ai-memory` `claude-code` `context` `agents`
 - **[Headroom](https://github.com/headroomlabs-ai/headroom)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Compresses tool outputs, logs, files and RAG chunks before they reach the LLM. Works as a library, proxy or MCP server.<br>
   🏷 `context-compression` `token-optimization` `proxy` `mcp`
+- **[squeez](https://github.com/claudioemmanuel/squeez)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Hook-based compressor that trims command output, re-reads and repeats before your coding agent CLI reads them.<br>
+  🏷 `context-compression` `token-saving` `claude-code` `cli`
 
 ## Local Models
 
@@ -68,6 +74,9 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
 
 ## Model Gateways & APIs
 
+- **[Claude Code Router](https://github.com/musistudio/claude-code-router)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Local gateway for Claude Code, Codex and other coding agents: routes to your chosen providers, with fallback and request logs.<br>
+  🏷 `llm-gateway` `model-routing` `claude-code` `open-source`
 - **[FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Gateway that puts many free LLM provider tiers behind one OpenAI-compatible endpoint, with routing and failover. Personal use only.<br>
   🏷 `llm-gateway` `free-llm` `openai-compatible` `routing`
@@ -84,6 +93,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
 
 ## Agent Tools & Data
 
+- **[agent-browser](https://agent-browser.dev/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Browser automation CLI for AI agents: compact page snapshots, clicks, typing, screenshots and recordings.<br>
+  🏷 `browser-automation` `ai-agents` `cli` `open-source`
+- **[Agent Reach](https://github.com/Panniantong/Agent-Reach)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  CLI that sets up and checks tools so agents can search and read X, Reddit, YouTube, GitHub and other platforms.<br>
+  🏷 `ai-agents` `web-data` `social-media` `cli`
 - **[ArtiGram](https://artigram.cafeboon.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server so an assistant can publish and update a post from a chat.<br>
   🏷 `mcp` `artifacts` `publishing` `gallery`<br>
@@ -98,6 +113,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
 - **[camofox-browser](https://github.com/jo-inc/camofox-browser)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Headless browser server for AI agents, built on Camoufox with fingerprint spoofing as a Puppeteer and Playwright replacement.<br>
   🏷 `headless-browser` `browser-automation` `ai-agents` `scraping`
+- **[CheapCarRent](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Read-only remote MCP server for searching rental cars and listing pickup cities and airports.<br>
+  🏷 `mcp` `travel` `car-rental` `search`<br>
+  💰 free<br>
+  🔗 [mcp](https://cheapcarent.com/mcp)
 - **[Crawl4AI](https://github.com/unclecode/crawl4ai)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source web crawler and scraper that turns pages into clean Markdown or structured JSON for RAG and AI agents. Run it yourself with Python or Docker, or use the hosted API.<br>
   🏷 `web-scraping` `crawler` `rag` `markdown` `open-source`
@@ -132,6 +152,9 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `phone-calls` `voice-agents` `ai-agents`<br>
   💰 paid<br>
   🔗 [mcp](https://api.voygr.tech/mcp)
+- **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  Python library that uses an LLM to extract the data you describe from web pages and local documents.<br>
+  🏷 `web-scraping` `data-extraction` `llm` `python`
 - **[Scrapling](https://github.com/D4Vinci/Scrapling)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Python web scraping framework for everything from a single request to a full crawl, with stealth fetching and a built-in MCP server.<br>
   🏷 `web-scraping` `crawler` `mcp` `python`<br>
@@ -140,3 +163,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Search Skool communities by keyword and read members, price, rating, estimated monthly revenue, and daily growth.<br>
   🏷 `mcp` `skool` `communities` `research`<br>
   💰 paid
+- **[Scrapy](https://www.scrapy.org/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  Open-source Python framework for fast, large-scale web crawling and structured data extraction.<br>
+  🏷 `web-scraping` `crawler` `data-extraction` `python`
+- **[YouTube Transcripts](https://apify.com/johnvc/YoutubeTranscripts)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted Apify Actor that returns YouTube video transcripts and subtitles as JSON, callable from MCP clients with your own Apify token.<br>
+  🏷 `mcp` `youtube` `transcripts`<br>
+  💰 paid<br>
+  🔗 [mcp](https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts)

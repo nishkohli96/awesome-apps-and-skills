@@ -16,6 +16,10 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   Curated gallery of web, app, UI and visual design work, with templates, tools and resources.<br>
   🏷 `design-inspiration` `gallery` `web-design`<br>
   💰 free
+- **[Mobbin](https://mobbin.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Searchable library of real mobile and web app screens and user flows for UI and UX design reference.<br>
+  🏷 `design-inspiration` `ui-patterns` `user-flows` `mobile-design`<br>
+  💰 freemium
 
 ## Design & Prototyping Tools
 
@@ -33,6 +37,10 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   Collaborative whiteboard for hand-drawn style diagrams.<br>
   🏷 `diagrams` `whiteboard`<br>
   💰 free
+- **[Kittl](https://www.kittl.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser design editor with AI image models, mockups and assets. Free plan is for personal use only.<br>
+  🏷 `graphic-design` `ai-design` `mockups`<br>
+  💰 freemium
 - **[Lovart](https://www.lovart.ai/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI design agent that turns a conversation into logos, posters, packaging, social content and video ads.<br>
   🏷 `ai-design` `branding` `graphic-design` `ai-agent`<br>
@@ -59,12 +67,18 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
 
 ## Motion & Animation
 
+- **[Anime.js](https://animejs.com/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  JavaScript animation engine for CSS, SVG, DOM attributes and objects, with timelines, scroll and draggable APIs.<br>
+  🏷 `animation` `javascript` `svg` `timeline`
 - **[animos](https://animos.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser tool with 25 animation templates for showcasing designs, exporting MP4 or WebM.<br>
   🏷 `animation` `motion-templates` `design-showcase`
 - **[gsap-skills](https://github.com/greensock/gsap-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Official GSAP skills that teach coding agents correct GreenSock usage: core API, timelines, ScrollTrigger, plugins, React and other frameworks, and performance.<br>
   🏷 `gsap` `animation` `scrolltrigger` `claude-skills`
+- **[Motion](https://motion.dev/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  Animation library for React, Vue and JavaScript with layout, scroll and gesture animations. Formerly Framer Motion.<br>
+  🏷 `animation` `react` `vue` `javascript`
 - **[Rive Agent Skills](https://github.com/rive-app/skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Official Rive skill that tells coding agents when Rive fits and points them to the runtime docs and CLI for building interactive animations. Installs as a plugin for Claude Code, Codex, Gemini CLI and more.<br>
   🏷 `rive` `interactive-animation` `claude-skills` `ui-motion`
@@ -81,12 +95,18 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
 - **[ai-design-skills](https://github.com/elayadesign/ai-design-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Collection of design skills for AI coding tools, including a landing page builder and a Figma designer that works with real structure like variables, text styles and components.<br>
   🏷 `web-design` `landing-page` `figma` `claude-skills`
+- **[Anatomy](https://github.com/wheresryan22/anatomy)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Agent skill that explains a technical idea as an interactive isometric figure, built with SVG, WebGL and 3D.<br>
+  🏷 `illustration` `svg` `webgl` `claude-skills`
 - **[awesome-design-skills](https://github.com/bergside/awesome-design-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Registry of 67 design-system skill files for AI agents, each with agent instructions and a human-readable design guide.<br>
   🏷 `design-system` `agent-skills` `design-md` `ui`
 - **[Hallmark](https://github.com/nutlope/hallmark)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Design skill for Claude Code, Codex, Cursor and OpenCode that builds pages from a catalog of themes and checks them against common AI-generated design tells. Includes redesign and audit commands.<br>
   🏷 `web-design` `anti-ai-slop` `themes` `claude-skills`
+- **[Impeccable](https://github.com/pbakaus/impeccable)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Design commands for coding agents to polish, critique and audit interfaces and catch generic AI styling.<br>
+  🏷 `ui-design` `design-review` `frontend` `claude-skills`
 - **[Taste Skill](https://www.tasteskill.dev/)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Open-source skill files that stop AI coding agents from generating generic frontends, installed with one command.<br>
   🏷 `frontend` `design` `agent-skills` `anti-slop`

@@ -1,6 +1,20 @@
 # 💼 Business
 
-_Customer support, data, analytics, email delivery and operations tools for running a business._
+_Customer support, CRM, data, analytics, email delivery and operations tools for running a business._
+
+## CRM
+
+- **[closer-skill](https://github.com/Jakeschincariol/closer-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skills that run sales: lead finding, cold outreach, follow-ups, call coaching and contracts.<br>
+  🏷 `sales` `crm` `outreach` `claude-skills`
+- **[Frappe CRM](https://frappe.io/crm)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source CRM for leads, deals, email and WhatsApp with unlimited users. Self-host or use the cloud.<br>
+  🏷 `crm` `sales` `self-hosted` `open-source`<br>
+  💰 freemium
+- **[Twenty](https://twenty.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source CRM and Salesforce alternative with custom objects, built to work with AI. Use the paid cloud or self-host the core for free.<br>
+  🏷 `crm` `sales` `self-hosted` `open-source`<br>
+  💰 freemium
 
 ## Customer Support
 
@@ -36,6 +50,20 @@ _Customer support, data, analytics, email delivery and operations tools for runn
   Transactional email API and SMTP relay with domain authentication, webhooks and analytics. Currently in early access.<br>
   🏷 `email-api` `smtp` `transactional-email` `developer-tools`<br>
   💰 freemium
+- **[listmonk](https://listmonk.app/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Open-source, self-hosted newsletter and mailing list manager with analytics and transactional email.<br>
+  🏷 `newsletter` `mailing-list` `self-hosted` `open-source`<br>
+  🔗 [demo](https://demo.listmonk.app/)
+- **[Mailflare](https://mailflare.co/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Self-hosted custom-domain email with calendar, drive, booking links and AI agents, on Cloudflare or Docker.<br>
+  🏷 `email` `self-hosted` `cloudflare` `open-source`
+
+## Project Management
+
+- **[Plane](https://plane.so/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source project management for teams and AI agents, with issues, sprints, docs and dashboards. Runs in the cloud or self-hosted.<br>
+  🏷 `project-management` `issue-tracking` `self-hosted` `open-source`<br>
+  💰 freemium
 
 ## Starting & Running a Business
 
@@ -53,3 +81,6 @@ _Customer support, data, analytics, email delivery and operations tools for runn
 - **[Minimalist Entrepreneur Skills](https://github.com/slavingia/skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Ten Claude Code skills based on The Minimalist Entrepreneur book by Sahil Lavingia, installed as a plugin.<br>
   🏷 `startup` `entrepreneurship` `minimalist` `claude-skills`
+- **[seed-skill](https://github.com/Jakeschincariol/seed-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Eleven free Claude skills that take a startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and investor outreach.<br>
+  🏷 `fundraising` `pitch-deck` `startup` `claude-skills`
