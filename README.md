@@ -41,7 +41,7 @@ Each entry has a colored type badge:
 ## Categories
 
 - 💻 [Coding](categories/coding.md) – Skills, MCP servers, apps, browser developer utilities and starter templates for writing, reviewing, testing and shipping code.
-- ✍️ [Writing & Editing](categories/writing-and-editing.md) – Tools and apps for drafting, editing and publishing text.
+- ✍️ [Writing & Editing](categories/writing-and-editing.md) – Tools and apps for drafting, editing, translating and publishing text.
 - 📄 [Documents & Files](categories/documents-and-files.md) – Create, edit, store and share documents, slides, PDFs and files.
 - 🎬 [Media](categories/media.md) – Tools for creating, editing, downloading and playing video, audio, images and 3D.
 - 📣 [Marketing & SEO](categories/marketing-and-seo.md) – Tools and skills for SEO audits, content strategy and growth.

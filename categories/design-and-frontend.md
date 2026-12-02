@@ -56,6 +56,10 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   AI product design agent that turns prompts into UI mockups, components and full designs on an infinite canvas.<br>
   🏷 `ai-design` `ui` `mockups` `prototyping`<br>
   💰 freemium
+- **[XShots](https://selfark.com/xshots/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  macOS screenshot-set editor with a continuous canvas, localized copy and batch PNG/JPEG export. Three-day trial, then paid.<br>
+  🏷 `app-store` `screenshots` `localization` `macos`<br>
+  💰 paid
 
 ## Motion & Animation
 
