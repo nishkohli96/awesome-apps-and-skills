@@ -69,6 +69,10 @@ _Create, edit, store and share documents, slides, PDFs and files._
 - **[PDF Tools](https://github.com/sammyZi/pdf-tools)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Free Android app with 24 PDF tools and a document scanner. Everything runs on-device, with no ads or sign-up.<br>
   🏷 `pdf` `android` `document-scanner` `offline` `open-source`
+  - **[PdfWord](https://pdfwordtools.pages.dev/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+    61 free PDF tools that run 100% in your browser, no signup, no watermark.<br>
+      🏷 `pdf` `privacy` `browser`<br>
+        💰 free
 - **[pdfme](https://github.com/pdfme/pdfme)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source TypeScript library for generating PDFs from templates, with a WYSIWYG template designer and a PDF viewer. Works in the browser and Node.js.<br>
   🏷 `pdf` `pdf-generation` `template-designer` `typescript`
