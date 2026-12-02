@@ -4,6 +4,9 @@ _Tools and skills for SEO audits, content strategy and growth._
 
 ## SEO
 
+- **[Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** <img align="absmiddle" alt="plugin" src="https://img.shields.io/badge/plugin-bf3989?style=flat-square"><br>
+  MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.<br>
+  🏷 `seo` `technical-seo` `schema-markup` `claude-code`
 - **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   SEO skill for Claude Code with 26 sub-skills and 19 agents for technical SEO, schema, content quality and AI search.<br>
   🏷 `seo` `claude-skills` `marketing` `audit`
