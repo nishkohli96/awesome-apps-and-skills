@@ -11,6 +11,10 @@ _Create, edit, store and share documents, slides, PDFs and files._
   Open-source DocuSign alternative for sending, signing and managing documents with templates and workflows. Use the hosted app or self-host it.<br>
   🏷 `e-signature` `documents` `self-hosted` `open-source`<br>
   💰 freemium
+- **[Papermark](https://www.papermark.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Open-source DocSend alternative for sharing documents and data rooms with page-by-page analytics.<br>
+  🏷 `document-sharing` `data-room` `analytics` `open-source`<br>
+  💰 freemium
 - **[Presenton](https://presenton.ai/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI presentation maker that turns prompts and documents into editable PPTX or PDF decks. Use the cloud app, self-host the open-source version or automate it through the API.<br>
   🏷 `slides` `presentations` `pptx` `open-source` `api`<br>
@@ -50,6 +54,10 @@ _Create, edit, store and share documents, slides, PDFs and files._
 - **[MarkItDown](https://github.com/microsoft/markitdown)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Python tool that converts PDFs, Office documents and other files to Markdown for use with LLMs.<br>
   🏷 `markdown` `file-conversion` `llm` `python`
+  - **[MuseTool](https://musetool.online)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  1,000+ free online tools: calculators, converters, countdown timers and more, no sign-up.<br>
+  🏷 `calculators` `converters` `pdf` `countdown-timers` `online-tools`<br>
+  💰 free
 - **[Nextcloud](https://nextcloud.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source platform for file storage, sharing and collaboration that you can self-host or get from a provider.<br>
   🏷 `file-sync` `collaboration` `self-hosted` `open-source`<br>
@@ -61,6 +69,10 @@ _Create, edit, store and share documents, slides, PDFs and files._
 - **[PDF Tools](https://github.com/sammyZi/pdf-tools)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Free Android app with 24 PDF tools and a document scanner. Everything runs on-device, with no ads or sign-up.<br>
   🏷 `pdf` `android` `document-scanner` `offline` `open-source`
+  - **[PdfWord](https://pdfwordtools.pages.dev/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+    61 free PDF tools that run 100% in your browser, no signup, no watermark.<br>
+      🏷 `pdf` `privacy` `browser`<br>
+        💰 free
 - **[pdfme](https://github.com/pdfme/pdfme)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source TypeScript library for generating PDFs from templates, with a WYSIWYG template designer and a PDF viewer. Works in the browser and Node.js.<br>
   🏷 `pdf` `pdf-generation` `template-designer` `typescript`
