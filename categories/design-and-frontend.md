@@ -37,6 +37,9 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   Collaborative whiteboard for hand-drawn style diagrams.<br>
   🏷 `diagrams` `whiteboard`<br>
   💰 free
+- **[Kite](https://kite.new)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Design canvas where Claude, Cursor or Codex draw editable frames, text and components over a hosted MCP server, in the same file your team edits.<br>
+  🏷 `ui-design` `design-tools` `mcp` `collaboration`<br>
 - **[Linger](https://withlinger.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Local macOS image library for design references, source links and notes, with color search and a canvas for arranging ideas.<br>
   🏷 `macos` `design-references` `visual-library` `local-first`<br>
