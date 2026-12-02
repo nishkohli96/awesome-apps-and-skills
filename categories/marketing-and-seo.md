@@ -30,7 +30,7 @@ _Tools and skills for SEO audits, content strategy and growth._
   🏷 `gtm` `workflow-automation` `ai-copywriting` `sales`<br>
   💰 paid
 - **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
-  Scrapes Google Maps business listings and reviews to CSV or JSON via CLI, web UI, REST API or MCP.<br>
+  Scrapes Google Maps business listings and reviews to CSV or JSON Lines via CLI, web UI, REST API or MCP.<br>
   🏷 `lead-generation` `google-maps` `scraper` `mcp`
 - **[google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source Google Maps scraper that exports business contact details to CSV. Runs locally in Docker or through a coding agent.<br>
