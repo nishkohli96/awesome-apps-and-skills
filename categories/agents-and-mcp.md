@@ -171,3 +171,10 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `youtube` `transcripts`<br>
   💰 paid<br>
   🔗 [mcp](https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts)
+
+## Cloud environments
+
+- **[Sandscale](https://sandscale.dev)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.<br>
+  🏷 `ai-agents` `devtools` `cloud`<br>
+  💰 freemium
