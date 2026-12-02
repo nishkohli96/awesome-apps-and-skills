@@ -16,6 +16,10 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   Curated gallery of web, app, UI and visual design work, with templates, tools and resources.<br>
   🏷 `design-inspiration` `gallery` `web-design`<br>
   💰 free
+- **[Mobbin](https://mobbin.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Searchable library of real mobile and web app screens and user flows for UI and UX design reference.<br>
+  🏷 `design-inspiration` `ui-patterns` `user-flows` `mobile-design`<br>
+  💰 freemium
 
 ## Design & Prototyping Tools
 
@@ -59,12 +63,18 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
 
 ## Motion & Animation
 
+- **[Anime.js](https://animejs.com/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  JavaScript animation engine for CSS, SVG, DOM attributes and objects, with timelines, scroll and draggable APIs.<br>
+  🏷 `animation` `javascript` `svg` `timeline`
 - **[animos](https://animos.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser tool with 25 animation templates for showcasing designs, exporting MP4 or WebM.<br>
   🏷 `animation` `motion-templates` `design-showcase`
 - **[gsap-skills](https://github.com/greensock/gsap-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Official GSAP skills that teach coding agents correct GreenSock usage: core API, timelines, ScrollTrigger, plugins, React and other frameworks, and performance.<br>
   🏷 `gsap` `animation` `scrolltrigger` `claude-skills`
+- **[Motion](https://motion.dev/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  Animation library for React, Vue and JavaScript with layout, scroll and gesture animations. Formerly Framer Motion.<br>
+  🏷 `animation` `react` `vue` `javascript`
 - **[Rive Agent Skills](https://github.com/rive-app/skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Official Rive skill that tells coding agents when Rive fits and points them to the runtime docs and CLI for building interactive animations. Installs as a plugin for Claude Code, Codex, Gemini CLI and more.<br>
   🏷 `rive` `interactive-animation` `claude-skills` `ui-motion`

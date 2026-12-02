@@ -17,6 +17,9 @@ _Resume, job search and personal productivity resources._
   Open-source job search engine indexing tech jobs from company career boards, with a CLI, MCP server and Chrome extension.<br>
   🏷 `jobs` `job-search` `cli` `mcp`<br>
   💰 free
+- **[hunter-skill](https://github.com/Jakeschincariol/hunter-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skills for job hunting: ranked listings, tailored resume, company research, outreach and interview prep.<br>
+  🏷 `job-search` `resume` `interview-prep` `claude-skills`
 - **[JobEmerge](https://www.jobemerge.work)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   An AI career copilot with a job-fit test, a 19-language resume translator and a simple Markdown resume editor. One-time pricing — nothing ever auto-renews.<br>
   🏷 `job-search` `resume` `ats` `career`<br>

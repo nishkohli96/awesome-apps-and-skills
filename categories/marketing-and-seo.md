@@ -56,6 +56,9 @@ _Tools and skills for SEO audits, content strategy and growth._
   Social media management tool for scheduling posts, managing multiple accounts, collaborating and tracking performance.<br>
   🏷 `social-media` `scheduling` `analytics` `content`<br>
   💰 freemium
+- **[whale-skill](https://github.com/Jakeschincariol/whale-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skills to get paying customers before launch: market research, demo, pitch and pre-sale.<br>
+  🏷 `sales` `pre-sales` `go-to-market` `claude-skills`
 - **[youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that help run a YouTube channel, covering scripts, titles and thumbnails, edit lists and retention analysis.<br>
   🏷 `youtube` `video-content` `social-media` `claude-skills`

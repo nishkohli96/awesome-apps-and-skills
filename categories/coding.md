@@ -42,6 +42,9 @@ _Skills, MCP servers, apps, browser developer utilities and starter templates fo
 
 ## Reverse Engineering
 
+- **[console-skill](https://github.com/Jakeschincariol/console-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skills for porting PlayStation 2 games you own to PC: reverse engineering, graphics, controls and mods.<br>
+  🏷 `reverse-engineering` `game-porting` `ps2` `claude-skills`
 - **[Craft Anything](https://github.com/storytold/craft-anything)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source Rust engine that studies how a website, app or game works, then has a coding agent build your own version and checks it against the original. Early alpha.<br>
   🏷 `reverse-engineering` `clean-room` `ai-agents` `rust`
