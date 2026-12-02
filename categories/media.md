@@ -40,6 +40,14 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[OpenCut](https://opencut.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source, privacy-first video editor that runs in your browser, an alternative to CapCut. In early beta.<br>
   🏷 `video-editing` `capcut-alternative` `open-source`
+- **[Valmera MCP](https://github.com/ABO3SKRALMASAOODI/valmera-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP connector for cutting uploaded footage, reviewing a preview and exporting MP4. Editing requires paid Valmera access.<br>
+  🏷 `video-editing` `mcp` `captions`<br>
+  🔗 [demo](https://valmera.io/claude-video-editor#revision-trial)
+- **[Vertov](https://vertov.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser screen recorder that edits video through its transcript and shares recordings by link. The core is self-hostable.<br>
+  🏷 `screen-recording` `video-editing` `captions`<br>
+  💰 freemium
 
 ## Motion Graphics & Animation
 
@@ -49,6 +57,13 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[bang-motion](https://github.com/bangtutorial/bang-motion)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Agent skill for browser motion graphics: openers, promos, product demos, kinetic typography and explainers built as a single HTML file that plays like video. Works with Claude Code, Codex, Gemini CLI and Cursor.<br>
   🏷 `motion-graphics` `kinetic-typography` `explainer` `claude-skills`
+- **[brag](https://github.com/latent-spaces/brag)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Agent skill that turns the project you built into a short launch video with music, motion and share copy.<br>
+  🏷 `launch-video` `motion-graphics` `claude-skills`<br>
+  🔗 [demo](https://latent-spaces.github.io/brag/)
+- **[Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase)** <img align="absmiddle" alt="starter" src="https://img.shields.io/badge/starter-7d5ba6?style=flat-square"><br>
+  Starter kit for animating hand-painted cartoons with Claude, using p5.js and p5.brush, the Clawd character with 31 acted emotions, and a guide for the model.<br>
+  🏷 `animation` `p5js` `claude-code` `cartoon`
 - **[claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude skill that teaches Claude to create and edit motion graphics videos with Remotion from a plain-English prompt.<br>
   🏷 `motion-graphics` `remotion` `video-editing` `claude-skills`
@@ -58,6 +73,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[EffectCraft](https://github.com/storytold/effectcraft)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source motion graphics and compositing app written in Rust, a clean-room take on After Effects.<br>
   🏷 `motion-graphics` `compositing` `rust` `video`
+- **[explainroo](https://www.explainroo.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Open-source tool that lets your AI agent make narrated explainer and product demo videos locally.<br>
+  🏷 `explainer-video` `product-demo` `ai-agents` `open-source`
 - **[Friction](https://friction.graphics/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source desktop motion graphics app for creating vector and raster animations for web and video. Exports animated SVG, and is built in C++ with Skia and Qt.<br>
   🏷 `motion-graphics` `animation` `vector` `svg` `open-source`
@@ -80,6 +98,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[OpenToonz](https://opentoonz.github.io/e/index.html)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source software for producing 2D animation, based on the Toonz software that Studio Ghibli used for years. Free for commercial and non-commercial projects.<br>
   🏷 `2d-animation` `animation-production` `open-source` `desktop`
+- **[Pencil2D](https://www.pencil2d.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Free open-source app for 2D hand-drawn animation with raster and vector layers, on Windows, macOS, Linux and FreeBSD.<br>
+  🏷 `2d-animation` `drawing` `open-source`
 - **[Prompt Motion](https://prompt-motion.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Gallery of motion videos made with Claude, with the prompts and skills behind each one, plus customizable templates.<br>
   🏷 `motion-design` `prompts` `video` `gallery`<br>
@@ -100,6 +121,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[text-to-lottie](https://github.com/diffusionstudio/lottie)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Open-source skill and player that lets coding agents generate production-ready Lottie animations from text prompts, SVGs and screenshots.<br>
   🏷 `lottie` `animation` `text-to-animation` `claude-skills`
+- **[video-director](https://github.com/win4r/video-director)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Claude skill for planning, building and QA-checking videos rendered from code (HTML or Canvas to MP4).<br>
+  🏷 `motion-graphics` `video-rendering` `explainer-video` `claude-skills`
 - **[vox-ai-motion-graphics-generator](https://github.com/Anil-matcha/vox-ai-motion-graphics-generator)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Agent skill that turns a topic into a Vox-style paper-collage explainer video, automating script, keyframes, animation, voice-over, music and captions. Needs a MuAPI key and ffmpeg.<br>
   🏷 `explainer-video` `motion-graphics` `ai-video` `claude-skills`
@@ -124,6 +148,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `image` `resize` `privacy`<br>
   💰 free
 
+- **[FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Compress JPG, PNG and WebP in the browser with adjustable quality and a maximum width.<br>
+  🏷 `image-compression` `resize` `browser`<br>
+  💰 free
+
 - **[GifLoom](https://gifloom.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Free browser-based GIF compressor and editor with local processing and no account required.<br>
   🏷 `gif` `image-editing` `local-first`<br>
@@ -145,6 +174,10 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Interactive 2D seating maps and 3D concert stage-view simulator covering 201 stadiums and arenas with 1x–10x zoom framing; free 1st seat without login.<br>
   🏷 `3d` `webgl` `visualization` `concerts`<br>
   💰 freemium
+- **[PixelArtHive](https://pixelarthive.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Convert images to pixel art and upscale pixel art for free, with local browser processing.<br>
+  🏷 `pixel-art` `image-editing` `local-first`<br>
+  💰 free
 - **[TeslaWraps](https://teslawraps.design)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Free browser Tesla Paint Shop wrap editor with model templates and PNG export; no account required for core editing.<br>
   🏷 `design` `mockup` `tesla` `image-editor`<br>
@@ -261,10 +294,6 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 
 ## Downloaders
 
-- **[InstaNoMark](https://instagramvideodownloadwithoutwatermaker.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
-  Paste a public Instagram Reel, post or IGTV link and save the original MP4 or MP3 audio, without the Instagram logo or @username.<br>
-  🏷 `downloader` `instagram` `video`<br>
-  💰 free
 - **[OmniGet](https://www.omniget.in/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Online downloader for videos, reels and photos from YouTube, Instagram, Facebook and X. No login needed.<br>
   🏷 `downloader` `video` `social-media`<br>
