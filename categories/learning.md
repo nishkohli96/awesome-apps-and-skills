@@ -37,6 +37,10 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Free course that takes you from beginner to building AI agents, with hands-on units, assignments and a certificate.<br>
   🏷 `ai-agents` `course` `huggingface` `learning`<br>
   💰 free
+- **[Resource Planet](https://resources.packscena.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Chinese learning and creative-resource index with public previews; cloud shares may require an account.<br>
+  🏷 `learning` `chinese` `directory`<br>
+  💰 free
 - **[System Design Primer](https://github.com/donnemartin/system-design-primer)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
   Study guide for designing large-scale systems and preparing for system design interviews, with worked examples and Anki flashcards.<br>
   🏷 `system-design` `interview-prep` `scalability` `learning`
