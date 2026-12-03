@@ -5,11 +5,11 @@
 # Badge images: ~270 requests per run, trips shields.io rate limits, and the URLs are static
 ^https://img\.shields\.io/
 
-# MCP endpoints only answer POST, a GET returns 405
+# MCP endpoints only answer POST, a GET returns 405 (Apify's answers 401 without a token)
 ^https://artigram\.cafeboon\.com/mcp$
 ^https://curlshot\.com/api/mcp$
 ^https://api\.voygr\.tech/mcp$
-^https://mcp.apify.com/$
+^https://mcp\.apify\.com/
 
 # LinkedIn answers bots with a non-standard 999 status
 ^https://www\.linkedin\.com/
