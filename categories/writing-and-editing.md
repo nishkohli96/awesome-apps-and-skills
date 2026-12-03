@@ -1,6 +1,6 @@
 # ✍️ Writing & Editing
 
-_Tools and apps for drafting, editing and publishing text._
+_Tools and apps for drafting, editing, translating and publishing text._
 
 ## Writing Skills
 
@@ -31,3 +31,10 @@ _Tools and apps for drafting, editing and publishing text._
   Open-source dictation app with local or cloud speech-to-text for dictation and meeting notes on desktop and iOS.<br>
   🏷 `dictation` `speech-to-text` `meeting-notes` `privacy`<br>
   💰 freemium
+
+## Translation
+
+- **[TypeNod](https://typenod.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  macOS 26+ input method that previews on-device translations while typing and re-edits them in place. US$9.90 lifetime; no free trial.<br>
+  🏷 `translation` `input-method` `macos` `offline`<br>
+  💰 paid

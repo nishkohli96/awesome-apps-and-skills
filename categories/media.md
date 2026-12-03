@@ -40,6 +40,10 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[OpenCut](https://opencut.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source, privacy-first video editor that runs in your browser, an alternative to CapCut. In early beta.<br>
   🏷 `video-editing` `capcut-alternative` `open-source`
+- **[Valmera MCP](https://github.com/ABO3SKRALMASAOODI/valmera-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP connector for cutting uploaded footage, reviewing a preview and exporting MP4. Editing requires paid Valmera access.<br>
+  🏷 `video-editing` `mcp` `captions`<br>
+  🔗 [demo](https://valmera.io/claude-video-editor#revision-trial)
 - **[Vertov](https://vertov.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser screen recorder that edits video through its transcript and shares recordings by link. The core is self-hostable.<br>
   🏷 `screen-recording` `video-editing` `captions`<br>
@@ -144,6 +148,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `image` `resize` `privacy`<br>
   💰 free
 
+- **[FujinAI Image Compressor](https://www.fujindeai.com/tools/compress-image)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Compress JPG, PNG and WebP in the browser with adjustable quality and a maximum width.<br>
+  🏷 `image-compression` `resize` `browser`<br>
+  💰 free
+
 - **[GifLoom](https://gifloom.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Free browser-based GIF compressor and editor with local processing and no account required.<br>
   🏷 `gif` `image-editing` `local-first`<br>
@@ -161,6 +170,14 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   AI photo editor for product pictures that removes backgrounds, generates scenes and makes marketplace-ready images.<br>
   🏷 `photo-editing` `background-remover` `product-photos` `ai`<br>
   💰 freemium
+- **[StagePeek](https://stagepeek.live/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Interactive 2D seating maps and 3D concert stage-view simulator covering 201 stadiums and arenas with 1x–10x zoom framing; free 1st seat without login.<br>
+  🏷 `3d` `webgl` `visualization` `concerts`<br>
+  💰 freemium
+- **[PixelArtHive](https://pixelarthive.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Convert images to pixel art and upscale pixel art for free, with local browser processing.<br>
+  🏷 `pixel-art` `image-editing` `local-first`<br>
+  💰 free
 - **[TeslaWraps](https://teslawraps.design)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Free browser Tesla Paint Shop wrap editor with model templates and PNG export; no account required for core editing.<br>
   🏷 `design` `mockup` `tesla` `image-editor`<br>

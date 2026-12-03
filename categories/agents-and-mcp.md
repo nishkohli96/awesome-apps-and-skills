@@ -159,6 +159,10 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Python web scraping framework for everything from a single request to a full crawl, with stealth fetching and a built-in MCP server.<br>
   🏷 `web-scraping` `crawler` `mcp` `python`<br>
   💰 free
+- **[Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp/tree/main/servers/skool-community-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Search Skool communities by keyword and read members, price, rating, estimated monthly revenue, and daily growth.<br>
+  🏷 `mcp` `skool` `communities` `research`<br>
+  💰 paid
 - **[Scrapy](https://www.scrapy.org/)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source Python framework for fast, large-scale web crawling and structured data extraction.<br>
   🏷 `web-scraping` `crawler` `data-extraction` `python`

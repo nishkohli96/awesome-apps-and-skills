@@ -4,6 +4,9 @@ _Tools and skills for SEO audits, content strategy and growth._
 
 ## SEO
 
+- **[Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** <img align="absmiddle" alt="plugin" src="https://img.shields.io/badge/plugin-bf3989?style=flat-square"><br>
+  MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.<br>
+  🏷 `seo` `technical-seo` `schema-markup` `claude-code`
 - **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   SEO skill for Claude Code with 26 sub-skills and 19 agents for technical SEO, schema, content quality and AI search.<br>
   🏷 `seo` `claude-skills` `marketing` `audit`
@@ -22,6 +25,9 @@ _Tools and skills for SEO audits, content strategy and growth._
 
 ## Marketing & Growth
 
+- **[ASOScan ASO Skills](https://github.com/ASOScan/aso-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  Nine App Store Optimization skills for Claude Code and Cursor. Two work with no account; the keyword, competitor and review skills need an ASOScan API key.<br>
+  🏷 `aso` `app-store` `google-play` `claude-skills`<br>
 - **[claude-ads](https://github.com/AgriciDaniel/claude-ads)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude Code skill that audits paid ad accounts across 12 platforms, including Google, Meta, LinkedIn and TikTok.<br>
   🏷 `paid-ads` `ppc` `claude-skills` `marketing`
@@ -56,6 +62,10 @@ _Tools and skills for SEO audits, content strategy and growth._
   Social media management tool for scheduling posts, managing multiple accounts, collaborating and tracking performance.<br>
   🏷 `social-media` `scheduling` `analytics` `content`<br>
   💰 freemium
+- **[Transformer.gg](https://transformer.gg/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Marketplace for booking sponsored posts from X creators, with tracked links and an MCP server, CLI and REST API for AI agents.<br>
+  🏷 `social-media` `marketing` `mcp` `creators`<br>
+  💰 freemium
 - **[Sellbird](https://github.com/ethanplusai/sellbird)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Self-hosted cold outreach run from Claude or Codex: finds leads, checks emails, drafts and sends once you approve.<br>
   🏷 `outreach` `lead-generation` `cold-email` `ai-agents`
@@ -68,6 +78,10 @@ _Tools and skills for SEO audits, content strategy and growth._
 
 ## AI Directories
 
+- **[AI Agency Search](https://aiagencysearch.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Directory of AI agencies searchable by service, US city and industry, with a free listing form for agencies.<br>
+  🏷 `ai-directory` `ai-agencies` `b2b-services`<br>
+  💰 freemium
 - **[MeetNewAI](https://meetnewai.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free bilingual directory of AI tools, AI games and MCP servers, organized by the job to get done.<br>
   🏷 `ai-directory` `mcp` `discovery` `bilingual`<br>
