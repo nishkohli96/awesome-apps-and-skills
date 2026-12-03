@@ -60,6 +60,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Agent skill that turns a technical book or document folder into a skill your agent reads chapter by chapter.<br>
   🏷 `books` `agent-skills` `study` `knowledge-base`
 
+- **[Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Interactive browser bridge-building physics simulator showing live compression/tension stress colours and slow-motion failure replays across 60 railway levels.<br>
+  🏷 `physics` `engineering` `simulation` `learning`<br>
+  💰 free
+
 - **[DeepTutor](https://github.com/HKUDS/DeepTutor)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source personalized AI tutor that learns from your documents, with practice questions, a learning journal and a CLI.<br>
   🏷 `ai-tutor` `education` `personalized-learning` `self-hosted`
