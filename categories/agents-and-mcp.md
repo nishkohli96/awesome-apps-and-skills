@@ -177,6 +177,10 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `web-scraping` `ai-agents` `api` `crawler`<br>
   💰 freemium
 
+- **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server for comparing ad spend and campaign results across connected sources. Requires an Improvado account and OAuth.<br>
+  🏷 `mcp` `marketing` `analytics`
+
 - **[Kilobat CLI](https://github.com/seifip/kilobat-cli)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Local macOS CLI and stdio MCP server for network diagnostics and keeping the Mac awake during a command.<br>
   🏷 `mcp` `macos` `network-diagnostics` `cli`<br>
