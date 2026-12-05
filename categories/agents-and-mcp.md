@@ -99,6 +99,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Gateway that puts many free LLM provider tiers behind one OpenAI-compatible endpoint, with routing and failover. Personal use only.<br>
   🏷 `llm-gateway` `free-llm` `openai-compatible` `routing`
 
+- **[Kunavo](https://kunavo.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Prepaid OpenAI-compatible API gateway with per-key usage tracking, CSV cost exports and monthly spending limits.<br>
+  🏷 `llm-api` `api-gateway` `usage-tracking`<br>
+  💰 paid
+
 - **[MiniMax](https://www.minimax.io/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   AI lab and platform offering multimodal models for text, video, speech and music, with an API and coding and design agents.<br>
   🏷 `llm` `multimodal` `ai-api` `agents`
