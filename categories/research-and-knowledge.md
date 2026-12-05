@@ -52,6 +52,10 @@ _Research, data analysis, prediction and knowledge-base tooling._
   💰 freemium<br>
   🔗 [demo](https://www.youtube.com/watch?v=MZESeiHWNgY)
 
+- **[Free LLM API Hub](https://freellmapihub.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Open dataset of LLM APIs with free tiers or trial credits, each entry dated and linked to the provider's docs.<br>
+  🏷 `llm` `api` `dataset`<br>
+  💰 free
 - **[MiroFish](https://mirofish.ai/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source swarm-intelligence engine that runs multi-agent simulations to predict outcomes.<br>
   🏷 `prediction` `multi-agent` `simulation` `forecasting`
