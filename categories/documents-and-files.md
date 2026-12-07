@@ -29,6 +29,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
 
 ## Files & PDF
 
+- **[500Toolbox](https://www.500toolbox.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free collection of 500+ online tools: PDF, image, video, converters, calculators and developer utilities, no signup.<br>
+    🏷 `pdf` `converters` `calculators` `utilities`<br>
+      💰 free
+
 - **[delphitools](https://delphi.tools/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Collection of small utilities for images, PDFs, audio, video, colour, text and dev work. No logins or data collection, everything runs locally in your browser.<br>
   🏷 `utilities` `pdf` `image-tools` `privacy` `open-source`<br>
