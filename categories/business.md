@@ -80,6 +80,11 @@ _Customer support, CRM, data, analytics, email delivery and operations tools for
 
 ## Starting & Running a Business
 
+- **[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Estimate net proceeds, borrowing costs and repayment gaps for UK limited companies considering short-term property finance.<br>
+  🏷 `bridging-finance` `calculator` `property`<br>
+  💰 free
+
 - **[Durable](https://durable.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI business builder that creates a website, SEO pages, a CRM and marketing tools in one app.<br>
   🏷 `website-builder` `small-business` `crm` `ai`<br>
