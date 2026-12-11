@@ -325,6 +325,12 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 
 ## Audio & Music
 
+- **[Klakk](https://tryklakk.com/en/download/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Desktop app for macOS and Windows that plays keyboard sounds as you type. Three-day trial from first launch, then a one-time purchase per platform.<br>
+  🏷 `keyboard` `sound-effects` `desktop`<br>
+  💰 paid<br>
+  🔗 [demo](https://tryklakk.com/en/keyboard-sounds/#sound-preview-samples)
+
 - **[Moonshine](https://github.com/moonshine-ai/moonshine)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source toolkit for real-time voice agents with low-latency speech-to-text and text-to-speech that run fully on-device, with no account or API keys.<br>
   🏷 `speech-to-text` `text-to-speech` `voice-agents` `on-device`
