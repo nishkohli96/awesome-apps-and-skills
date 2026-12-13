@@ -43,6 +43,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
   🏷 `photos` `encrypted-storage` `privacy` `self-hosted` `open-source`<br>
   💰 freemium
 
+- **[FileToLink](https://filetolink.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Turns any file into a link that recipients open without an account. Free up to 10 MB, paid plans from $3/month.<br>
+  🏷 `file-sharing` `file-transfer` `qr-code`<br>
+  💰 freemium
+
 - **[Free PDF Converter](https://free-pdf-converter.web-free.site/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser-based PDF toolkit (merge, split, compress, convert and related tools); processing runs locally in the browser.<br>
   🏷 `pdf` `privacy` `browser`<br>
