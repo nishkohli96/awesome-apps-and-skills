@@ -54,6 +54,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   Thirteen free Claude skills that help run an Instagram account, covering Reels hooks, captions, profile review and content planning.<br>
   🏷 `instagram` `social-media` `content` `claude-skills`
 
+- **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Monitor posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities from an AI agent over OAuth.<br>
+  🏷 `market-monitoring` `linkedin` `sales` `mcp`<br>
+  💰 freemium
+
 - **[linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Twelve Claude Code and Codex skills that draft LinkedIn posts, comments and replies in your voice for your approval.<br>
   🏷 `linkedin` `social-media` `content` `claude-skills`
