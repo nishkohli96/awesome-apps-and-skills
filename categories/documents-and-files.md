@@ -44,7 +44,7 @@ _Create, edit, store and share documents, slides, PDFs and files._
   💰 freemium
 
 - **[FileToLink](https://filetolink.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
-  Turns any file into a link that recipients open without an account. Free up to 10 MB, paid plans from $3/month.<br>
+  Turns any file into a link that recipients open without an account. Free up to 10 MB, paid plans from $3/month, or $15 billed yearly.<br>
   🏷 `file-sharing` `file-transfer` `qr-code`<br>
   💰 freemium
 
