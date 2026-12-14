@@ -61,6 +61,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `screen-recording` `video-editing` `captions`<br>
   💰 freemium
 
+- **[Vidmoat](https://www.vidmoat.com)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Hosted AI video editor in the browser: describe edits in chat, review them on a multi-track timeline and render MP4.<br>
+  🏷 `video-editing` `captions` `timeline` `mcp`<br>
+  💰 freemium
+
 ## Motion Graphics & Animation
 
 - **[anidoodle](https://github.com/alexgreensh/anidoodle)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
