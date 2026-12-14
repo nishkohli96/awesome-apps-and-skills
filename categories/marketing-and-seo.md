@@ -17,6 +17,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   🏷 `seo` `keyword-research` `rank-tracking` `open-source`<br>
   💰 freemium
 
+- **[SEOService.pk](https://www.seoservice.pk/seo-tools.html)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+12 free SEO tools including audit, keyword density, word counter, meta tag and sitemap generators. No sign-up.<br>
+  🏷 `seo` `audit` `keyword-density` `sitemap`<br>
+    💰 free
+  
 - **[Ubersuggest](https://ubersuggest.com/en)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   SEO tool for keyword research, competitor analysis and site audits, with a free search tier and paid plans.<br>
   🏷 `seo` `keyword-research` `site-audit` `competitor-analysis`<br>
