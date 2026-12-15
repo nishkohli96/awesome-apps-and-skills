@@ -334,11 +334,6 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `music-player` `streaming` `desktop`<br>
   💰 free
 
-- **[PodAnswer](https://podanswer.com)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
-  Podcast discovery site that turns episode transcripts into answer pages, each quote timestamped back to the audio and credited to the show.<br>
-  🏷 `podcasts` `discovery` `transcripts`<br>
-  💰 freemium
-
 - **[Roam Radio](https://roamradios.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free web directory and player for live radio stations worldwide, browsable by country, genre, language or on a globe map.<br>
   🏷 `radio` `streaming` `music`<br>
