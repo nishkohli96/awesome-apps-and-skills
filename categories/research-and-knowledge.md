@@ -56,15 +56,15 @@ _Research, data analysis, prediction and knowledge-base tooling._
   Open-source swarm-intelligence engine that runs multi-agent simulations to predict outcomes.<br>
   🏷 `prediction` `multi-agent` `simulation` `forecasting`
 
-- **[PodAnswer](https://podanswer.com)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
-  Podcast answer engine that turns episode transcripts into answer pages, each quote timestamped back to the audio and credited to the show.<br>
-  🏷 `podcasts` `answer-engine` `transcripts` `discovery`<br>
-  💰 freemium
-
 - **[Morphic](https://github.com/miurla/morphic)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source AI search engine with a generative UI that answers with cited sources and rich inline components. Self-host it with Docker and choose your own models and search providers.<br>
   🏷 `ai-search` `answer-engine` `generative-ui` `self-hosted`<br>
   🔗 [demo](https://chat.morphic.sh)
+
+- **[PodAnswer](https://podanswer.com)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Podcast answer engine that turns episode transcripts into answer pages, each quote timestamped back to the audio and credited to the show.<br>
+  🏷 `podcasts` `answer-engine` `transcripts` `discovery`<br>
+  💰 freemium
 
 - **[QuestionPunk](https://www.questionpunk.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Run surveys and AI-moderated voice or chat interviews, then compare responses across groups.<br>
