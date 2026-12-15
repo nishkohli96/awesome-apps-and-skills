@@ -53,6 +53,11 @@ _Skills, MCP servers, apps, browser developer utilities and starter templates fo
 
 ## Browser Developer Utilities
 
+- **[AutoCat](https://autocatsol.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  176 free browser utilities — PDF merge, image compression, password, QR and JSON tools — plus a Solana token risk scanner; no account or wallet.<br>
+  🏷 `web-tools` `client-side` `no-signup` `solana`<br>
+  💰 free
+
 - **[BestJSON](https://bestjson.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Format, validate, repair, compare and convert JSON locally in the browser without an account.<br>
   🏷 `json` `developer-tools` `client-side`<br>
