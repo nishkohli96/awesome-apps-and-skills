@@ -12,6 +12,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   SEO skill for Claude Code with 26 sub-skills and 19 agents for technical SEO, schema, content quality and AI search.<br>
   🏷 `seo` `claude-skills` `marketing` `audit`
 
+- **[MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free no-signup robots.txt and llms.txt checker for 10+ AI search crawlers (GPTBot, ClaudeBot, PerplexityBot), paired with an MIT Python CLI.<br>
+  🏷 `seo` `geo` `robots-txt` `ai-crawlers`<br>
+  💰 free
+
 - **[OpenSEO](https://openseo.so/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source alternative to Ahrefs and Semrush for keyword research, backlinks, rank tracking and site audits. Self-hostable.<br>
   🏷 `seo` `keyword-research` `rank-tracking` `open-source`<br>
