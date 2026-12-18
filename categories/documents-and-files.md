@@ -100,6 +100,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
       🏷 `pdf` `privacy` `browser`<br>
         💰 free
 
+- **[Qiayan Tools](https://tools.qiayanai.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser tools for merging and protecting PDFs, converting spreadsheets and checking subtitle files without signing in.<br>
+  🏷 `pdf` `spreadsheets` `subtitles` `file-conversion`<br>
+  💰 free
+
 - **[Stirling PDF](https://www.stirling.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source PDF editor you can run on your own infrastructure, with a free plan and paid team plans.<br>
   🏷 `pdf` `editor` `self-hosted` `open-source`<br>
