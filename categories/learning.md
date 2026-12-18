@@ -65,6 +65,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Agent skill that turns a technical book or document folder into a skill your agent reads chapter by chapter.<br>
   🏷 `books` `agent-skills` `study` `knowledge-base`
 
+- **[CrossCalc](https://crosscalc.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Punnett square calculator for genetics homework: shows gametes, the dihybrid square and phenotype ratios for two parent genotypes.<br>
+  🏷 `genetics` `biology` `education`<br>
+  💰 free
+
 - **[DeepTutor](https://github.com/HKUDS/DeepTutor)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source personalized AI tutor that learns from your documents, with practice questions, a learning journal and a CLI.<br>
   🏷 `ai-tutor` `education` `personalized-learning` `self-hosted`
