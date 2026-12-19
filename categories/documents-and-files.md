@@ -23,6 +23,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
   🏷 `slides` `presentations` `pptx` `open-source` `api`<br>
   💰 freemium
 
+- **[Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free countdown timer and stopwatch add-on embedded directly inside Google Slides for classes, workshops and presentations.<br>
+  🏷 `google-slides` `timer` `presentations` `teaching`<br>
+  💰 free
+
 - **[WordCraft](https://github.com/storytold/wordcraft)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source word processor written in Rust, a clean-room take on Microsoft Word.<br>
   🏷 `word-processor` `documents` `rust`
