@@ -334,6 +334,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `music-player` `streaming` `desktop`<br>
   💰 free
 
+- **[PitchShiftLab](https://pitchshiftlab.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser-local WebAssembly audio pitch (±12 st, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) changer with A/B looping and local WAV/MP3 export.<br>
+  🏷 `audio` `pitch-shifter` `bpm-changer` `webassembly`<br>
+  💰 free
+
 - **[Roam Radio](https://roamradios.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free web directory and player for live radio stations worldwide, browsable by country, genre, language or on a globe map.<br>
   🏷 `radio` `streaming` `music`<br>
