@@ -57,6 +57,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
   🏷 `pdf` `markdown` `file-conversion` `online-tool`<br>
   💰 freemium
 
+- **[Kitnuv](https://kitnuv.com/en/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free browser tools to merge, split and sign PDFs, compress images, trim audio and read QR codes, with files processed on the device.<br>
+  🏷 `pdf` `images` `audio` `privacy`<br>
+  💰 free
+
 - **[LocalSend](https://localsend.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Free open-source app that shares files between nearby devices over your local network, with no internet needed.<br>
   🏷 `file-sharing` `airdrop-alternative` `cross-platform` `offline`
