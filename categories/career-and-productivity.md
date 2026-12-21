@@ -21,6 +21,11 @@ _Resume, job search and personal productivity resources._
   🏷 `jobs` `job-search` `cli` `mcp`<br>
   💰 free
 
+- **[Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Unofficial Google Jobs scraper on Apify: job listings for a query and location as JSON, with apply links, callable from MCP clients.<br>
+  🏷 `jobs` `job-search` `mcp` `data`<br>
+  💰 paid
+
 - **[hunter-skill](https://github.com/Jakeschincariol/hunter-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude skills for job hunting: ranked listings, tailored resume, company research, outreach and interview prep.<br>
   🏷 `job-search` `resume` `interview-prep` `claude-skills`
