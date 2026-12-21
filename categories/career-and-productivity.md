@@ -30,6 +30,11 @@ _Resume, job search and personal productivity resources._
   🏷 `job-search` `resume` `ats` `career`<br>
   💰 freemium
 
+- **[Kitbly Resume Builder](https://kitbly.com/resume-builder)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Build a resume in the browser and export it as PDF or Word, with 54 designs.<br>
+   🏷 `resume` `career` `pdf`<br>
+    💰 free
+
 - **[LinkedIn Optimization Playbook](https://adititabiyamishra.notion.site/LinkedIn-Optimization-Playbook-275914b15de88073807edea84dead6fe)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
   Step-by-step Notion playbook for optimizing a LinkedIn profile for recruiters, with prompts, free tools and examples.<br>
   🏷 `linkedin` `job-search` `profile` `recruiters`<br>
