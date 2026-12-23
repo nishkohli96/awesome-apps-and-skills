@@ -81,11 +81,6 @@ _Tools and skills for SEO audits, content strategy and growth._
   Self-hosted cold outreach run from Claude or Codex: finds leads, checks emails, drafts and sends once you approve.<br>
   🏷 `outreach` `lead-generation` `cold-email` `ai-agents`
 
-- **[Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools/submit)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
-  Free directory of AI tools by category. Makers submit with no account and get a followed link; agents can submit through an API.<br>
-  🏷 `ai-directory` `launch` `backlinks` `ai-tools`<br>
-  💰 free
-
 - **[Transformer.gg](https://transformer.gg/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Marketplace for booking sponsored posts from X creators, with tracked links and an MCP server, CLI and REST API for AI agents.<br>
   🏷 `social-media` `marketing` `mcp` `creators`<br>
@@ -110,3 +105,8 @@ _Tools and skills for SEO audits, content strategy and growth._
   Free bilingual directory of AI tools, AI games and MCP servers, organized by the job to get done.<br>
   🏷 `ai-directory` `mcp` `discovery` `bilingual`<br>
   💰 free
+
+- **[Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools/submit)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Free directory of AI tools by category. Makers submit with no account and get a followed link; agents can submit through an API.<br>
+  🏷 `ai-directory` `launch` `backlinks` `ai-tools`<br>
+  💰 freemium
