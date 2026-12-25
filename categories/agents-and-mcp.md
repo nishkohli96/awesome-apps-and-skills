@@ -177,6 +177,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `web-scraping` `ai-agents` `api` `crawler`<br>
   💰 freemium
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"> <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
+  5 clinical & nutrition agent skills (`SKILL.md`), 41 browser-private clinical calculators, and a zero-auth Remote MCP server across 15 languages (informational, non-diagnostic).<br>
+  🏷 `mcp` `claude-skills` `healthcare` `calculators`<br>
+  💰 free<br>
+  🔗 [mcp](https://healthvietnam.com/mcp)
+
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted MCP server for comparing ad spend and campaign results across connected sources. Requires an Improvado account and OAuth.<br>
   🏷 `mcp` `marketing` `analytics`
