@@ -81,6 +81,10 @@ _Tools and skills for SEO audits, content strategy and growth._
   Self-hosted cold outreach run from Claude or Codex: finds leads, checks emails, drafts and sends once you approve.<br>
   🏷 `outreach` `lead-generation` `cold-email` `ai-agents`
 
+- **[TokPortal](https://github.com/tokportal/tokportal-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Schedule posts and track results on TikTok and Instagram accounts operated by human managers.<br>
+  🏷 `tiktok` `instagram` `scheduling` `analytics`
+
 - **[Transformer.gg](https://transformer.gg/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Marketplace for booking sponsored posts from X creators, with tracked links and an MCP server, CLI and REST API for AI agents.<br>
   🏷 `social-media` `marketing` `mcp` `creators`<br>
