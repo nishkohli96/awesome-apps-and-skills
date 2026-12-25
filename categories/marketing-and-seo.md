@@ -105,3 +105,8 @@ _Tools and skills for SEO audits, content strategy and growth._
   Free bilingual directory of AI tools, AI games and MCP servers, organized by the job to get done.<br>
   🏷 `ai-directory` `mcp` `discovery` `bilingual`<br>
   💰 free
+
+- **[Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools/submit)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Free directory of AI tools by category. Makers submit with no account and get a followed link; agents can submit through an API.<br>
+  🏷 `ai-directory` `launch` `backlinks` `ai-tools`<br>
+  💰 freemium
