@@ -66,6 +66,11 @@ _Research, data analysis, prediction and knowledge-base tooling._
   🏷 `surveys` `user-interviews` `market-research` `ai-interviews`<br>
   💰 freemium
 
+- **[RedCopilot](https://redcopilot.certifiedkarma.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  AI chat over recent Reddit data: what people in a niche discuss, trending posts per subreddit and threads by keyword, with source links.<br>
+  🏷 `reddit` `market-research` `mcp`<br>
+  💰 freemium
+
 - **[Vane](https://github.com/ItzCrazyKns/Vane)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Privacy-focused, self-hosted AI answering engine that searches the web through SearxNG and answers with cited sources, using local models via Ollama or cloud providers.<br>
   🏷 `ai-search` `answer-engine` `self-hosted` `ollama` `privacy`
