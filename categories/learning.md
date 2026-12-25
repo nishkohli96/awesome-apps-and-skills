@@ -104,3 +104,9 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Free, example-driven reference for PHP, SQL, JavaScript, and Microsoft Access.<br>
   🏷 `web-development` `sql` `php`<br>
   💰 free
+
+- **[SkillXM](https://skillxm.cn)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Chinese primary-school teaching tools for Chinese and math practice, question generation and worksheet creation.<br>
+  🏷 `primary-school` `teaching-tools` `math` `chinese`<br>
+  💰 freemium
+
