@@ -69,6 +69,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Open-source personalized AI tutor that learns from your documents, with practice questions, a learning journal and a CLI.<br>
   🏷 `ai-tutor` `education` `personalized-learning` `self-hosted`
 
+- **[Knwdle](https://knwdle.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  College search for India and the US, with grade, GPA, attendance and financial aid calculators. No sign-up.<br>
+  🏷 `college-search` `calculators` `students` `education`<br>
+  💰 free
+
 - **[Learn Anything](https://learn-anything.xyz/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free platform that connects you to the best resources for learning any topic.<br>
   🏷 `learning` `resources` `discovery`<br>
