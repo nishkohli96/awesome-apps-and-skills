@@ -123,6 +123,11 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
   🏷 `ui-motion` `transitions` `animation` `claude-skills`<br>
   💰 freemium
 
+- **[WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
+  Draws volumetric clouds and lightning on a canvas with WebGPU. The demo contains flashes.<br>
+  🏷 `animation` `webgpu` `wgsl` `typescript`<br>
+  🔗 [demo](https://anriku-ventures.github.io/webgpu-storm-clouds/)
+
 ## Frontend Skills
 
 - **[ai-design-skills](https://github.com/elayadesign/ai-design-skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
