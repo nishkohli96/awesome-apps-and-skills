@@ -13,6 +13,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
   🏷 `e-signature` `documents` `self-hosted` `open-source`<br>
   💰 freemium
 
+- **[Matlack](https://matlack.io/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Build proposals and quotes, collect electronic signatures, and send PDFs for signature.<br>
+  🏷 `proposals` `e-signature` `documents` `mcp`<br>
+  💰 freemium
+
 - **[Papermark](https://www.papermark.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source DocSend alternative for sharing documents and data rooms with page-by-page analytics.<br>
   🏷 `document-sharing` `data-room` `analytics` `open-source`<br>
