@@ -1,6 +1,6 @@
 # 💼 Business
 
-_Customer support, CRM, data, analytics, email delivery and operations tools for running a business._
+_Customer support, CRM, data, analytics, email delivery, payments and operations tools for running a business._
 
 ## CRM
 
@@ -102,6 +102,11 @@ _Customer support, CRM, data, analytics, email delivery and operations tools for
 - **[Minimalist Entrepreneur Skills](https://github.com/slavingia/skills)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Ten Claude Code skills based on The Minimalist Entrepreneur book by Sahil Lavingia, installed as a plugin.<br>
   🏷 `startup` `entrepreneurship` `minimalist` `claude-skills`
+
+- **[Plandalf](https://plandalf.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Checkouts, order bumps and payment plans for a website you already have, with sales paid to your own Stripe account.<br>
+  🏷 `checkout` `payments` `stripe` `small-business`<br>
+  💰 freemium
 
 - **[seed-skill](https://github.com/Jakeschincariol/seed-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that take a startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and investor outreach.<br>
