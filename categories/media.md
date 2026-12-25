@@ -229,6 +229,10 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `design` `mockup` `tesla` `image-editor`<br>
   💰 freemium
 
+- **[Tripo MCP](https://github.com/AceDataCloud/TripoMCP)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  MCP server that makes 3D drafts from text or reference images, then exports completed assets as glTF or OBJ through a metered API.<br>
+  🏷 `3d` `asset-generation` `mcp`
+
 - **[Upscayl](https://upscayl.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Free and open-source AI image upscaler for Linux, macOS and Windows that enlarges images while keeping quality.<br>
   🏷 `image-upscaler` `ai` `photo-enhancement` `open-source`
