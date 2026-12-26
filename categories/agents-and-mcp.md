@@ -114,6 +114,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
 
 ## Agent Tools & Data
 
+- **[60db MCP](https://github.com/60db-ai/mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  MCP server for the 60db voice API: text to speech, speech to text, voice cloning and transcription. Hosted at mcp.60db.ai.<br>
+  🏷 `text-to-speech` `speech-to-text` `voice` `mcp`<br>
+  💰 freemium
+
 - **[agent-browser](https://agent-browser.dev/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Browser automation CLI for AI agents: compact page snapshots, clicks, typing, screenshots and recordings.<br>
   🏷 `browser-automation` `ai-agents` `cli` `open-source`
