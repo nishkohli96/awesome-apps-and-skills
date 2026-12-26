@@ -57,6 +57,11 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
   🏷 `email-api` `smtp` `transactional-email` `developer-tools`<br>
   💰 freemium
 
+- **[FirstSales](https://firstsales.io)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  AI SDR that researches leads, then writes and sends personal cold emails, with mailbox warm-up.<br>
+  🏷 `cold-email` `sales` `outreach` `email-warmup`<br>
+  💰 paid
+
 - **[listmonk](https://listmonk.app/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source, self-hosted newsletter and mailing list manager with analytics and transactional email.<br>
   🏷 `newsletter` `mailing-list` `self-hosted` `open-source`<br>
