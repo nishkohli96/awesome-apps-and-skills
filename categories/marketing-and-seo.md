@@ -8,6 +8,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.<br>
   🏷 `seo` `technical-seo` `schema-markup` `claude-code`
 
+- **[AskSERP](https://askserp.com/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server for read-only Search Console, Google Analytics and Bing Webmaster data. 15 free lookups, then $99 once.<br>
+  🏷 `seo` `search-console` `analytics` `mcp`<br>
+  💰 paid
+
 - **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   SEO skill for Claude Code with 26 sub-skills and 19 agents for technical SEO, schema, content quality and AI search.<br>
   🏷 `seo` `claude-skills` `marketing` `audit`
