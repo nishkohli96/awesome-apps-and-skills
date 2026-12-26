@@ -84,6 +84,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   🏷 `roadmaps` `developer-career` `guides` `learning`<br>
   💰 freemium
 
+- **[SkillXM](https://skillxm.cn)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Chinese primary-school teaching tools for Chinese and math practice, question generation and worksheet creation.<br>
+  🏷 `primary-school` `teaching-tools` `math` `chinese`<br>
+  💰 freemium
+
 - **[StudyArena](https://studyarena.com)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Compare three anonymous AI answers to a study question, vote, then reveal the models. Free account required.<br>
   🏷 `education` `ai` `learning`<br>
