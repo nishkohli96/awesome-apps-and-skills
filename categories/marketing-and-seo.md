@@ -33,6 +33,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   Nine App Store Optimization skills for Claude Code and Cursor. Two work with no account; the keyword, competitor and review skills need an ASOScan API key.<br>
   🏷 `aso` `app-store` `google-play` `claude-skills`<br>
 
+- **[Autoposting](https://autoposting.ai)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Schedules and publishes posts to X, LinkedIn, Instagram, Threads and YouTube, with a CLI.<br>
+  🏷 `social-media` `scheduling` `publishing` `cli`<br>
+  💰 paid
+
 - **[claude-ads](https://github.com/AgriciDaniel/claude-ads)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude Code skill that audits paid ad accounts across 12 platforms, including Google, Meta, LinkedIn and TikTok.<br>
   🏷 `paid-ads` `ppc` `claude-skills` `marketing`
