@@ -57,6 +57,11 @@ _Resume, job search and personal productivity resources._
 
 ## Productivity
 
+- **[Browsevo](https://browsevo.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Chrome extension that saves tabs and windows into workspaces with groups, notes and tasks, and restores them later. No account needed.<br>
+  🏷 `tab-manager` `session-manager` `chrome-extension` `productivity`<br>
+  💰 free
+
 - **[Cal.com](https://cal.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Open-source scheduling tool with booking links, calendar sync, reminders and video calls. Can be self-hosted.<br>
   🏷 `scheduling` `calendar` `booking` `open-source`<br>
