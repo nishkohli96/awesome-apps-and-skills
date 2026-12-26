@@ -25,6 +25,11 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
   🏷 `customer-support` `live-chat` `helpdesk` `open-source`<br>
   💰 freemium
 
+- **[Communicate](https://communicate.so)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  AI customer support agent that answers customer questions from your docs.<br>
+  🏷 `customer-support` `ai-agent` `helpdesk`<br>
+  💰 paid
+
 ## Data & Analytics
 
 - **[Baserow](https://baserow.io/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
