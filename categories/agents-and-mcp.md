@@ -192,6 +192,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   💰 paid<br>
   🔗 [mcp](https://api.voygr.tech/mcp)
 
+- **[Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Free open-source VPN and free proxy app with an optional local stdio MCP server for aggregate pool and gateway health and job progress.<br>
+  🏷 `mcp` `networking` `proxy` `vpn`<br>
+  💰 free
+
 - **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Python library that uses an LLM to extract the data you describe from web pages and local documents.<br>
   🏷 `web-scraping` `data-extraction` `llm` `python`
