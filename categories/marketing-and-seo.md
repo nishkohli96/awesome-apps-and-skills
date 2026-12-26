@@ -9,7 +9,7 @@ _Tools and skills for SEO audits, content strategy and growth._
   🏷 `seo` `technical-seo` `schema-markup` `claude-code`
 
 - **[AskSERP](https://askserp.com/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
-  Hosted MCP server for read-only Search Console, Google Analytics and Bing Webmaster data. 15 free lookups, then $99 once.<br>
+  Hosted MCP server for read-only Search Console, Google Analytics and Bing Webmaster data. 15 free lookups, then a one-time payment.<br>
   🏷 `seo` `search-console` `analytics` `mcp`<br>
   💰 paid
 
