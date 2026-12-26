@@ -298,6 +298,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
   💰 paid
 
+- **[MartLLM](https://martllm.com/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  MCP server for image, video, speech and music generation through one prepaid API key, with the job's cost quoted before it runs.<br>
+  🏷 `mcp` `ai-image` `ai-video` `text-to-speech`<br>
+  💰 paid
+
 - **[Open Generative AI](https://muapi.ai/open-generative-ai)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser studio for generating images and video with 200+ AI models such as Flux, Kling and Veo.<br>
   🏷 `image-generation` `video-generation` `ai-studio`<br>
