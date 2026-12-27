@@ -298,6 +298,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
   💰 paid
 
+- **[Nano Banana 3](https://nanabanana3.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Online AI photo editor and 8K image generator with layer decomposition, transparent PNG cutouts and precise typography rendering.<br>
+  🏷 `ai-image-generator` `photo-editing` `layer-decomposition` `png-cutout`<br>
+  💰 freemium
+
 - **[Open Generative AI](https://muapi.ai/open-generative-ai)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser studio for generating images and video with 200+ AI models such as Flux, Kling and Veo.<br>
   🏷 `image-generation` `video-generation` `ai-studio`<br>
