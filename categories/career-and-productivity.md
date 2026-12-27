@@ -115,6 +115,11 @@ _Resume, job search and personal productivity resources._
   🏷 `focus` `screen-time` `android` `ios`<br>
   💰 free
 
+- **[SpinWheelSocial](https://spinwheelsocial.com/classroom-wheel)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free browser wheel spinner for classrooms, team standups, and giveaways with Web Crypto randomness, OBS overlay mode, and zero signup.<br>
+  🏷 `random-picker` `classroom` `standups` `obs`<br>
+  💰 free
+
 - **[Yellow Tomato](https://yellowtomato.app/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Pomodoro timer for Chrome, iPhone and iPad that blocks chosen sites and apps only during focus sessions, with tasks and stats.<br>
   🏷 `focus` `pomodoro` `chrome-extension` `ios`<br>
