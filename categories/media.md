@@ -259,6 +259,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
   💰 paid
 
+- **[Banana Pro AI](https://bananaproai.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser-based 4K AI image generator and conversational photo editor with consistent characters and legible text rendering.<br>
+  🏷 `ai-image-generator` `photo-editing` `4k-images` `character-consistency`<br>
+  💰 freemium
+
 - **[dime dime baby ai](https://dimedimebabyai.dev)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   AI dance effect that turns one photo into a ~5s 480p 9:16 dance video, in Quince Classic or Party Groove styles. Independent; paid from $7.99.<br>
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
