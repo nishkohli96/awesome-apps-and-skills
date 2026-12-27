@@ -329,6 +329,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 
 ## Audio & Music
 
+- **[LyricViz](https://lyricviz.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free browser lyric video maker and audio-reactive visualizer: upload a track up to 50 MB, sync lyrics, and export a full-song 720p30 MP4.<br>
+  🏷 `lyric-video` `music-visualizer` `video-maker`<br>
+  💰 freemium
+
 - **[Moonshine](https://github.com/moonshine-ai/moonshine)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Open-source toolkit for real-time voice agents with low-latency speech-to-text and text-to-speech that run fully on-device, with no account or API keys.<br>
   🏷 `speech-to-text` `text-to-speech` `voice-agents` `on-device`
