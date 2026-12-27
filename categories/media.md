@@ -360,6 +360,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   OpenAI's open-source general-purpose speech recognition model, usable from Python or the command line to transcribe and translate audio.<br>
   🏷 `speech-to-text` `transcription` `translation` `open-source`
 
+- **[Whisper Web](https://whisperweb.art/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser-based AI speech-to-text studio that transcribes audio and video in 100+ languages with timestamps and SRT, VTT or TXT export.<br>
+  🏷 `speech-to-text` `transcription` `subtitles` `whisper`<br>
+  💰 freemium
+
 ## Media Servers
 
 - **[Jellyfin](https://jellyfin.org/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
