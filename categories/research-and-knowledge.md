@@ -73,3 +73,8 @@ _Research, data analysis, prediction and knowledge-base tooling._
 - **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source AI trading research agent for analysing markets and backtesting strategies. A research tool, not financial advice.<br>
   🏷 `trading` `backtesting` `market-research` `ai-agents`
+
+- **[True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Browser-local 3-year total cost of ownership, hidden upsell, and cost-per-use calculator for comparing durable consumer gear and subscriptions.<br>
+  🏷 `calculator` `consumer-research` `cost-analysis` `privacy`<br>
+  💰 free
