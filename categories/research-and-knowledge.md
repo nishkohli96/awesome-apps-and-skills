@@ -34,6 +34,11 @@ _Research, data analysis, prediction and knowledge-base tooling._
 
 ## Research & Analysis
 
+- **[AITools](https://allaitools.app/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Curated directory of 130+ AI apps and foundation models across 18 categories with pricing filters and side-by-side alternative comparisons.<br>
+  🏷 `ai-directory` `ai-tools` `comparison` `discovery`<br>
+  💰 free
+
 - **[BambooAI](https://github.com/pgalko/BambooAI)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   AI data analyst that works step by step in Python and keeps a reproducible record. Supports hosted and local models.<br>
   🏷 `data-analysis` `ai-agents` `python` `reproducible`
