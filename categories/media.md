@@ -33,6 +33,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Gives AI coding agents a language and workflow for creating video: drop in a video and the agent rebuilds it with footage, captions, B-roll and effects, or write one from scratch.<br>
   🏷 `video-creation` `ai-agents` `captions` `claude-skills`
 
+- **[LiveGen AI Webcam Filters](https://livegen.ai/tools/ai-webcam-filter)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Preview a live face swap or outfit change in a browser, then capture the window in OBS Studio for a stream or a video call.<br>
+  🏷 `video` `webcam` `streaming` `obs`<br>
+  💰 freemium
+
 - **[LosslessCut](https://losslesscut.app/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source app for cutting, trimming and merging video and audio without re-encoding, on Mac, Windows and Linux.<br>
   🏷 `video-cutter` `lossless` `ffmpeg` `video-editing`
