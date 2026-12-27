@@ -186,6 +186,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `macos` `network-diagnostics` `cli`<br>
   💰 free
 
+- **[PageFacet](https://github.com/pagefacet/pagefacet-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Web rendering API and MCP server returning screenshots, clean Markdown, computed CSS design tokens, and site diagnostics from any URL.<br>
+  🏷 `mcp` `screenshots` `markdown` `design-tokens`<br>
+  💰 freemium<br>
+  🔗 [demo](https://pagefacet.dev/tools)
+
 - **[PlaceCall](https://github.com/voygr-tech/placecall)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Lets an AI agent phone US businesses to book, ask questions or get quotes, and returns the call outcome, transcript and recording.<br>
   🏷 `mcp` `phone-calls` `voice-agents` `ai-agents`<br>
