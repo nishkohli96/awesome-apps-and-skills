@@ -347,6 +347,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Open-source music and podcast player for Android and Linux with local playback, podcast search and offline downloads, internet radio and custom themes.<br>
   🏷 `music-player` `podcasts` `internet-radio` `open-source`
 
+- **[SoundboardTap](https://soundboardtap.com/custom-soundboard)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser soundboard with 376 Web Audio synthesized sound pads, custom pad mixer, live pitch/reverb sliders, and 16-bit WAV export with no signup.<br>
+  🏷 `audio` `soundboard` `web-audio` `wav-export`<br>
+  💰 free
+
 - **[Udio](https://www.udio.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI music generator for creating, discovering and sharing songs in seconds.<br>
   🏷 `ai-music` `music-generation` `audio`
