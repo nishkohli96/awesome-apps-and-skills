@@ -307,6 +307,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Open-source agentic video production system that turns a coding agent into a studio. A Windows desktop app is in private alpha.<br>
   🏷 `ai-video` `video-production` `ai-agents` `open-source`
 
+- **[PoseLoop](https://poseloop.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser-based AI motion transfer studio that applies a reference video's full-body moves and audio to a single character photo for 9:16 social clips.<br>
+  🏷 `ai-video` `motion-transfer` `character-animation` `short-form-video`<br>
+  💰 freemium
+
 - **[PromptImage](https://promptimage.cloud)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Free AI image & video studio with a prompt library; freemium signup credits, no card required.<br>
   🏷 `ai-image` `ai-video` `prompt-library` `image-generation`<br>
