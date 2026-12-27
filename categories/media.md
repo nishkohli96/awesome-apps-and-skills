@@ -322,6 +322,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-image` `text-to-image` `image-to-image` `seedream`<br>
   💰 freemium
 
+- **[Tatany](https://tatany.app/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Online AI tattoo design generator and custom stencil studio turning ideas, symbols and prompts into printable tattoo outlines.<br>
+  🏷 `ai-tattoo-generator` `tattoo-design` `stencil-maker` `ai-art`<br>
+  💰 freemium
+
 - **[YouTube Agentic AI Studio](https://github.com/raunakpatil/youtube-agentic-ai-studio)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source Python pipeline that researches, scripts, narrates and uploads faceless YouTube videos from one topic, with a local web GUI.<br>
   🏷 `youtube-automation` `faceless-youtube` `ai-agents` `video-generation`<br>
