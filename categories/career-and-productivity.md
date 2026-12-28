@@ -66,6 +66,11 @@ _Resume, job search and personal productivity resources._
   Open-source clipboard manager for Windows, macOS and Linux, with history, editing and scripting.<br>
   🏷 `clipboard` `clipboard-manager` `productivity` `scripting`
 
+- **[DeskSprite](https://desksprite.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Free desktop pet app for Windows and macOS: an AI companion that lives on your desktop, answers your clicks, follows your cursor and naps while you focus. Upload a photo to create your own AI pet.<br>
+  🏷 `desktop-pet` `ai-companion` `focus` `windows` `macos`<br>
+  💰 free
+
 - **[EpicMail](https://epicmail.org/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3. Adventurer: 3 accounts, $0 unless upgraded; signup and valid card required.<br>
   🏷 `email` `unified-inbox` `webmail`<br>
