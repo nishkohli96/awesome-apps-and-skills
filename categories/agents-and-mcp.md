@@ -118,6 +118,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Browser automation CLI for AI agents: compact page snapshots, clicks, typing, screenshots and recordings.<br>
   🏷 `browser-automation` `ai-agents` `cli` `open-source`
 
+- **[Agent Parts](https://agentparts.dev/data/mcp/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Search AI tools by task and check which MCP clients support Streamable HTTP and OAuth. Each profile links to the publisher’s documentation.<br>
+  🏷 `mcp` `ai-agents` `tool-discovery`<br>
+  💰 free
+
 - **[Agent Reach](https://github.com/Panniantong/Agent-Reach)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   CLI that sets up and checks tools so agents can search and read X, Reddit, YouTube, GitHub and other platforms.<br>
   🏷 `ai-agents` `web-data` `social-media` `cli`
