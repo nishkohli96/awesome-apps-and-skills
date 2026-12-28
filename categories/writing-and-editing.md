@@ -35,6 +35,11 @@ _Tools and apps for drafting, editing, translating and publishing text._
   🏷 `dictation` `speech-to-text` `meeting-notes` `privacy`<br>
   💰 freemium
 
+- **[Take Dictation](https://takedictation.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  On-device English dictation at the cursor on Apple silicon Macs with macOS 26 or later. Starts at $9/month after a 14-day card-free trial.<br>
+  🏷 `dictation` `speech-to-text` `macos` `offline`<br>
+  💰 paid
+
 ## Translation
 
 - **[TypeNod](https://typenod.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
