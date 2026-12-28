@@ -84,6 +84,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   🏷 `roadmaps` `developer-career` `guides` `learning`<br>
   💰 freemium
 
+- **[Smartest Country Games](https://smartestcountrygames.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free browser geography and country-ranking trivia game with daily challenges covering world literacy, education, and IQ datasets.<br>
+  🏷 `geography` `trivia` `education` `browser-game`<br>
+  💰 free
+
 - **[StudyArena](https://studyarena.com)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Compare three anonymous AI answers to a study question, vote, then reveal the models. Free account required.<br>
   🏷 `education` `ai` `learning`<br>
