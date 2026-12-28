@@ -173,6 +173,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Open-source desktop app for artists, designers and filmmakers to create with AI image, video and 3D tools.<br>
   🏷 `ai-art` `filmmaking` `3d` `image-generation`
 
+- **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square">
+  Convert up to ten HEIC or HEIF images to JPEG locally and download them individually or in a ZIP.<br>
+  🏷 `heic` `jpeg` `image-conversion`<br>
+  💰 free
+
 - **[claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude Code skill that paints procedural illustrations in dozens of styles, from ink wash and watercolour to stained glass and pixel art, using code instead of an image model. Outputs images and draw-on GIFs.<br>
   🏷 `illustration` `procedural-art` `generative-art` `claude-skills`

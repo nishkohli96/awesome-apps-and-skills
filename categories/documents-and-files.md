@@ -34,6 +34,11 @@ _Create, edit, store and share documents, slides, PDFs and files._
 
 ## Files & PDF
 
+- **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square">
+  Place a drawn signature or text on a PDF page and save a copy without uploading the file.<br>
+  🏷 `pdf` `annotation` `privacy`<br>
+  💰 free
+
 - **[delphitools](https://delphi.tools/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Collection of small utilities for images, PDFs, audio, video, colour, text and dev work. No logins or data collection, everything runs locally in your browser.<br>
   🏷 `utilities` `pdf` `image-tools` `privacy` `open-source`<br>
