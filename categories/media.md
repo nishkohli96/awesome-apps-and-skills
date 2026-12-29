@@ -322,6 +322,9 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-image` `text-to-image` `image-to-image` `seedream`<br>
   💰 freemium
 
+- **[VideoChat.im](https://videochat.im/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser-based live AI video chat and voice-call tester & directory with no sign-up required — free to browse, freemium.
+
 - **[YouTube Agentic AI Studio](https://github.com/raunakpatil/youtube-agentic-ai-studio)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source Python pipeline that researches, scripts, narrates and uploads faceless YouTube videos from one topic, with a local web GUI.<br>
   🏷 `youtube-automation` `faceless-youtube` `ai-agents` `video-generation`<br>
