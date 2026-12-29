@@ -17,7 +17,7 @@ _Tools and skills for SEO audits, content strategy and growth._
   🏷 `seo` `keyword-research` `rank-tracking` `open-source`<br>
   💰 freemium
 
-- **[Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-nishkohli96&utm_medium=github&utm_campaign=staila)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+- **[Staila AI Visibility Checker](https://staila.app/ai-visibility-checker)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand or others. Needs a work email.<br>
   🏷 `ai-visibility` `geo` `seo` `brand-monitoring`<br>
   💰 free
