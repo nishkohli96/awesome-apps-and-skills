@@ -293,6 +293,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-video` `photo-to-video` `effects`<br>
   💰 paid
 
+- **[ImgAI](https://imgai.ai/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Generate images from text, edit a reference photo, or animate a still image with a motion prompt.<br>
+  🏷 `image-generation` `photo-editing` `image-to-video`<br>
+  💰 freemium
+
 - **[KDA Firestarter AI Dance](https://kdafirestarterai.dev)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   AI dance effect that turns one photo into a 13s 480p 21:9 solo dance video. Independent and unofficial; not affiliated with Riot Games or K/DA; paid from $7.99.<br>
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
