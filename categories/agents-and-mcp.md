@@ -210,6 +210,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `skool` `communities` `research`<br>
   💰 paid
 
+- **[TranscriptFeed](https://github.com/transcriptfeed/transcriptfeed-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  YouTube Transcript API and hosted Streamable HTTP MCP server (9 read-only tools) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks.<br>
+  🏷 `mcp` `youtube` `transcripts` `rag`<br>
+  💰 freemium<br>
+  🔗 [docs](https://transcriptfeed.com/mcp-guide)
+
 - **[YouTube Transcripts](https://apify.com/johnvc/YoutubeTranscripts)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted Apify Actor that returns YouTube video transcripts and subtitles as JSON, callable from MCP clients with your own Apify token.<br>
   🏷 `mcp` `youtube` `transcripts`<br>
