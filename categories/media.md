@@ -380,3 +380,8 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Feature-rich command-line audio and video downloader with a large and actively maintained list of supported sites.<br>
   🏷 `downloader` `video` `audio` `cli`
+
+- **[VideoChat.im](https://videochat.im/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Live face-to-face AI video chat and voice calls directly in the browser with no sign-up required.<br>
+  🏷 `ai-video` `voice-chat` `browser` `web-app`<br>
+  💰 freemium
