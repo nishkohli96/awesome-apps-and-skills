@@ -69,6 +69,12 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Open-source personalized AI tutor that learns from your documents, with practice questions, a learning journal and a CLI.<br>
   🏷 `ai-tutor` `education` `personalized-learning` `self-hosted`
 
+- **[JLPT Read](https://jlptread.com/app)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  Japanese graded-reading platform (JLPT N5–N1) for Web, iOS, and Android with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and six free no-login study tools.<br>
+  🏷 `japanese` `language-learning` `graded-reading` `furigana` `kanji`<br>
+  💰 freemium<br>
+  🔗 [website](https://jlptread.com)
+
 - **[Learn Anything](https://learn-anything.xyz/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Free platform that connects you to the best resources for learning any topic.<br>
   🏷 `learning` `resources` `discovery`<br>
