@@ -117,3 +117,8 @@ _Create, edit, store and share documents, slides, PDFs and files._
 - **[Unstract](https://github.com/Zipstack/unstract)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source platform that uses LLMs to turn PDFs, images and scans into structured JSON from natural-language prompts. Deploy it as an API or ETL pipeline, with any LLM provider.<br>
   🏷 `document-extraction` `llm` `pdf` `etl` `self-hosted`
+
+- **[Zetrenoid](https://zetrenoid.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  13 free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files; most run in the browser and a few use secure server processing. No sign-up.<br>
+  🏷 `csv` `excel` `data-tools` `file-conversion`<br>
+  💰 free
