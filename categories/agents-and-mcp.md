@@ -210,6 +210,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `skool` `communities` `research`<br>
   💰 paid
 
+- **[TranscriptFetch](https://transcriptfetch.com/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server and API for transcripts of YouTube, TikTok and Instagram videos, from one video to whole channels.<br>
+  🏷 `mcp` `transcripts` `youtube` `tiktok`<br>
+  💰 paid<br>
+  🔗 [docs](https://transcriptfetch.com/docs/mcp)
+
 - **[YouTube Transcripts](https://apify.com/johnvc/YoutubeTranscripts)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted Apify Actor that returns YouTube video transcripts and subtitles as JSON, callable from MCP clients with your own Apify token.<br>
   🏷 `mcp` `youtube` `transcripts`<br>
