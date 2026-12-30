@@ -80,6 +80,12 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
 
 ## Starting & Running a Business
 
+- **[Amazon VAT Auditor](https://amazon-vat.metamirror.club/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Browser extension and CLI for EU/UK Amazon VAT compliance, separating FBA inventory reimbursements, IOSS/OMP sales, and cross-year credit notes.<br>
+  🏷 `ecommerce` `vat` `amazon-fba` `accounting`<br>
+  💰 freemium<br>
+  🔗 [release](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)
+
 - **[Durable](https://durable.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   AI business builder that creates a website, SEO pages, a CRM and marketing tools in one app.<br>
   🏷 `website-builder` `small-business` `crm` `ai`<br>
