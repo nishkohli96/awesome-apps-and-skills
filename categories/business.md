@@ -32,6 +32,11 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
   🏷 `no-code` `database` `airtable-alternative` `open-source`<br>
   💰 freemium
 
+- **[Leadsets](https://www.leadsets.ai)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Search and enrich B2B people and companies and verify work emails through an API or MCP.<br>
+  🏷 `b2b` `data-enrichment` `sales`<br>
+  💰 freemium
+
 - **[OpnForm](https://opnform.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Form and survey builder with unlimited responses on the free plan. Use the cloud, EU hosting or self-host it for full control of your data.<br>
   🏷 `forms` `surveys` `no-code` `self-hosted`<br>
