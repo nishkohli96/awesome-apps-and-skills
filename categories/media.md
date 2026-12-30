@@ -298,6 +298,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   🏷 `ai-video` `dance` `photo-to-video` `effects`<br>
   💰 paid
 
+- **[LobbyClip](https://www.lobbyclip.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Turns two photos into short AI duo videos; video generation is paid, with a separate free PNG photo-layout export.<br>
+  🏷 `ai-video` `photo-to-video` `photo-layout`<br>
+  💰 freemium
+
 - **[Open Generative AI](https://muapi.ai/open-generative-ai)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Browser studio for generating images and video with 200+ AI models such as Flux, Kling and Veo.<br>
   🏷 `image-generation` `video-generation` `ai-studio`<br>
