@@ -58,7 +58,12 @@ _Skills, MCP servers, apps, browser developer utilities and starter templates fo
   🏷 `json` `developer-tools` `client-side`<br>
   💰 free
 
-## Reverse Engineering
+- **[Online Ctrl+H](https://ctrlh.pages.dev/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+    Find and replace with regex, match case, whole word, per-line mode and prefix/suffix/infix presets; runs in the browser, text never uploaded.<br>
+  🏷 `find-and-replace` `regex` `text`<br>
+     💰 free
+
+  ## Reverse Engineering
 
 - **[console-skill](https://github.com/Jakeschincariol/console-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Claude skills for porting PlayStation 2 games you own to PC: reverse engineering, graphics, controls and mods.<br>
