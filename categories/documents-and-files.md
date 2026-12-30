@@ -119,6 +119,6 @@ _Create, edit, store and share documents, slides, PDFs and files._
   🏷 `document-extraction` `llm` `pdf` `etl` `self-hosted`
 
 - **[Zetrenoid](https://zetrenoid.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
-  13 free browser tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up.<br>
+  13 free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files; most run in the browser and a few use secure server processing. No sign-up.<br>
   🏷 `csv` `excel` `data-tools` `file-conversion`<br>
   💰 free
