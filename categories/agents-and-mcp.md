@@ -122,6 +122,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   CLI that sets up and checks tools so agents can search and read X, Reddit, YouTube, GitHub and other platforms.<br>
   🏷 `ai-agents` `web-data` `social-media` `cli`
 
+- **[AI Detector](https://github.com/CancelYourSaas/ai-detector)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Flags AI-sounding copy in sites and repos with explainable tell rules and a local classifier; also runs as a CLI and git-push gate.<br>
+  🏷 `mcp` `ai-detection` `content` `cli`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/ai-detector)
+
 - **[ArtiGram](https://artigram.cafeboon.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server so an assistant can publish and update a post from a chat.<br>
   🏷 `mcp` `artifacts` `publishing` `gallery`<br>
@@ -177,6 +183,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `web-scraping` `ai-agents` `api` `crawler`<br>
   💰 freemium
 
+- **[Hookcut](https://github.com/CancelYourSaas/hookcut-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Turns long videos into branded, captioned vertical shorts, with the AI assistant choosing the moments.<br>
+  🏷 `mcp` `video` `shorts` `captions`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/hookcut-mcp)
+
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted MCP server for comparing ad spend and campaign results across connected sources. Requires an Improvado account and OAuth.<br>
   🏷 `mcp` `marketing` `analytics`
@@ -192,6 +204,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   💰 paid<br>
   🔗 [mcp](https://api.voygr.tech/mcp)
 
+- **[Publishr](https://github.com/CancelYourSaas/publishr-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Writes, scores and publishes SEO articles from Claude to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook.<br>
+  🏷 `mcp` `seo` `publishing` `content`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/content-writer)
+
 - **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** <img align="absmiddle" alt="library" src="https://img.shields.io/badge/library-0a7ea4?style=flat-square"><br>
   Python library that uses an LLM to extract the data you describe from web pages and local documents.<br>
   🏷 `web-scraping` `data-extraction` `llm` `python`
@@ -205,10 +223,28 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Open-source Python framework for fast, large-scale web crawling and structured data extraction.<br>
   🏷 `web-scraping` `crawler` `data-extraction` `python`
 
+- **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Search Console, GA4, Bing Webmaster, IndexNow and site crawling plus AI-readiness and AI-visibility checks for Claude.<br>
+  🏷 `mcp` `seo` `analytics` `search-console`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/seo-mcp)
+
 - **[Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp/tree/main/servers/skool-community-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Search Skool communities by keyword and read members, price, rating, estimated monthly revenue, and daily growth.<br>
   🏷 `mcp` `skool` `communities` `research`<br>
   💰 paid
+
+- **[Slidecut](https://github.com/CancelYourSaas/slidecut-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them.<br>
+  🏷 `mcp` `video` `slideshow` `social`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/slidecut-mcp)
+
+- **[X MCP](https://github.com/CancelYourSaas/x-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Finds top X posts and reply opportunities, then drafts, schedules and posts through a Chrome extension in your own browser.<br>
+  🏷 `mcp` `social-media` `x` `scheduling`<br>
+  💰 free<br>
+  🔗 [site](https://cancelyoursaas.com/mcp/x-mcp)
 
 - **[YouTube Transcripts](https://apify.com/johnvc/YoutubeTranscripts)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted Apify Actor that returns YouTube video transcripts and subtitles as JSON, callable from MCP clients with your own Apify token.<br>
