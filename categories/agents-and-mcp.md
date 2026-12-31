@@ -156,6 +156,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   💰 freemium<br>
   🔗 [mcp](https://curlshot.com/api/mcp)
 
+- **[DafTipul Website to Markdown RAG Crawler](https://apify.com/daftipul_studio/fast-website-markdown-rag-crawler)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Hosted Apify crawler that turns website pages into Markdown and token-counted RAG chunks with headings, SEO metadata, and AI-readiness signals.<br>
+  🏷 `web-crawler` `markdown` `rag` `ai-agents`<br>
+  💰 paid
+
 - **[DC Hub](https://github.com/azmartone67/dchub-mcp-server)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Live data layer for data-center site selection; DCPI scores grid power across 300+ markets daily (94 MCP tools).<br>
   🏷 `mcp` `data-centers` `energy` `site-selection`<br>
