@@ -1,6 +1,13 @@
 # ⚙️ Automation & DevOps
 
-_CI/CD, scheduling, and workflow automation._
+_CI/CD, scheduling, monitoring, and workflow automation._
+
+## Monitoring
+
+- **[12happy](https://www.12hpy.com/free-uptime-monitoring)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Checks websites, APIs and servers from outside and alerts you when one goes down. The free plan has 50 monitors.<br>
+  🏷 `uptime` `monitoring` `status-page` `alerts`<br>
+  💰 freemium
 
 ## Workflow Automation
 
