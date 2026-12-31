@@ -74,6 +74,11 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   🏷 `learning` `resources` `discovery`<br>
   💰 free
 
+- **[Number Into Roman](https://www.numberintoroman.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free online Roman numeral converter that converts numbers to Roman numerals and back, with a reference chart.<br>
+  🏷 `roman-numerals` `converter` `reference` `learning`<br>
+  💰 free
+
 - **[OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
   Open-source multi-agent interactive classroom that turns a topic into a guided, interactive AI learning session.<br>
   🏷 `ai-classroom` `education` `multi-agent` `self-hosted`<br>
