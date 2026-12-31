@@ -122,6 +122,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   CLI that sets up and checks tools so agents can search and read X, Reddit, YouTube, GitHub and other platforms.<br>
   🏷 `ai-agents` `web-data` `social-media` `cli`
 
+- **[AI K-Stock Data](https://aikstockdata.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server and keyless JSON/CSV API for Korean listed stocks: T+1 closing prices, daily history, DART filing receipt times and earnings.<br>
+  🏷 `mcp` `finance` `korea` `stock-data`<br>
+  💰 free<br>
+  🔗 [mcp](https://mcp.aikstockdata.com/mcp)
+
 - **[ArtiGram](https://artigram.cafeboon.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server so an assistant can publish and update a post from a chat.<br>
   🏷 `mcp` `artifacts` `publishing` `gallery`<br>
