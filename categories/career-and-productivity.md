@@ -106,6 +106,10 @@ _Resume, job search and personal productivity resources._
   🏷 `ai-agents` `productivity` `local-first`<br>
   💰 freemium
 
+- **[PurposeGate](https://purposegate.com/)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
+  iPhone app that shows a short pause and a question before the apps you choose open, during the hours you set, with timed unlocks and daily limits.<br>
+  🏷 `focus` `screen-time` `app-blocker` `ios`<br>
+  💰 freemium
 - **[Reminder Desk](https://github.com/nishkohli96/reminder-desk)** <img align="absmiddle" alt="plugin" src="https://img.shields.io/badge/plugin-bf3989?style=flat-square"><br>
   Claude plugin and skill for daily to-do reminders that send push notifications until you tick each task off.<br>
   🏷 `reminders` `todo` `push-notifications` `claude-plugin`
