@@ -17,6 +17,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Claude Code skill that turns long videos into vertical shorts: it scores the best segments, snaps cuts to natural boundaries and renders animated captions with Remotion.<br>
   🏷 `shorts` `video-editing` `captions` `remotion` `claude-skills`
 
+- **[ExactGIF](https://exactgif.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Convert a video to an animated GIF in the browser with a file size cap and optional locks for resolution, frame rate or colors.<br>
+  🏷 `video` `gif` `file-size` `webassembly`<br>
+  💰 free
+
 - **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Local video editor for coding agents with 42 FFmpeg tools and an MCP server: cut, captions, reframe, loudness and platform exports, with no cloud or API keys.<br>
   🏷 `ffmpeg` `video-editing` `mcp` `claude-skills`
