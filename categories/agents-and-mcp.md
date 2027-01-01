@@ -172,6 +172,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   Local stdio MCP server that forwards calls to a hosted Apify endpoint (needs your own `APIFY_TOKEN`), for Etsy search results by keyword, marketplace and category, plus daily sales counts and growth for any Etsy shop.<br>
   🏷 `mcp` `etsy` `ecommerce` `data`
 
+- **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Official hosted MCP server for managing Eventtia events, attendees, registrations, agendas, check-ins and payments. Requires an Eventtia account and OAuth.<br>
+  🏷 `mcp` `events` `event-management`<br>
+  💰 paid
+
 - **[Firecrawl](https://www.firecrawl.dev/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Web data API that lets AI agents search, scrape, map and crawl the web. The core is open source.<br>
   🏷 `web-scraping` `ai-agents` `api` `crawler`<br>
