@@ -90,6 +90,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   Claude skills to get paying customers before launch: market research, demo, pitch and pre-sale.<br>
   🏷 `sales` `pre-sales` `go-to-market` `claude-skills`
 
+- **[whichprogram MCP](https://www.whichprogram.com/mcp/help)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Find affiliate programs by country or network and compare commissions and cookie windows for up to four programs.<br>
+  🏷 `affiliate-marketing` `commissions` `mcp`<br>
+  💰 free
+
 - **[youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that help run a YouTube channel, covering scripts, titles and thumbnails, edit lists and retention analysis.<br>
   🏷 `youtube` `video-content` `social-media` `claude-skills`
