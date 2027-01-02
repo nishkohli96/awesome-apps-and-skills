@@ -55,6 +55,12 @@ _Guides, books, courses, learning tools, newsletters and channels worth followin
   Study guide for designing large-scale systems and preparing for system design interviews, with worked examples and Anki flashcards.<br>
   🏷 `system-design` `interview-prep` `scalability` `learning`
 
+## Game Guides
+
+- **[Eat the Earth Guide](https://www.eattheearthguide.fyi/)** <img align="absmiddle" alt="guide" src="https://img.shields.io/badge/guide-9a6700?style=flat-square"><br>
+  Free English/Chinese fan guide with a utensil unlock calculator, local cake-flavor checklist, controls and co-op help.<br>
+  🏷 `game-guide` `calculator` `checklist`
+
 ## Learning Tools
 
 - **[Anx Reader](https://github.com/Anxcye/anx-reader)** <img align="absmiddle" alt="app" src="https://img.shields.io/badge/app-1f883d?style=flat-square"><br>
