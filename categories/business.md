@@ -113,6 +113,11 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
   🏷 `checkout` `payments` `stripe` `small-business`<br>
   💰 freemium
 
+- **[QuickSinq](https://quicksinq.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Review PayPal Business sales and fees before posting to Wave. Starts at $9/month and requires a separately billed Wave Pro or Wave Advisor plan.<br>
+  🏷 `bookkeeping` `paypal` `wave` `small-business`<br>
+  💰 paid
+
 - **[seed-skill](https://github.com/Jakeschincariol/seed-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that take a startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and investor outreach.<br>
   🏷 `fundraising` `pitch-deck` `startup` `claude-skills`

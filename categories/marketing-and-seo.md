@@ -72,6 +72,11 @@ _Tools and skills for SEO audits, content strategy and growth._
   🏷 `telegram` `marketing` `community-discovery`<br>
   💰 freemium
 
+- **[Overdrive Lab Agent](https://overdrivelab.com/agents)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Draft, review and schedule approved brand posts in a compatible AI app. $24.99 per brand monthly after a seven-day trial that requires a card.<br>
+  🏷 `mcp` `social-media` `scheduling` `content`<br>
+  💰 paid
+
 - **[Publer](https://publer.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Social media management tool for scheduling posts, managing multiple accounts, collaborating and tracking performance.<br>
   🏷 `social-media` `scheduling` `analytics` `content`<br>
