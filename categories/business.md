@@ -111,3 +111,8 @@ _Customer support, CRM, data, analytics, email delivery, payments and operations
 - **[seed-skill](https://github.com/Jakeschincariol/seed-skill)** <img align="absmiddle" alt="skill" src="https://img.shields.io/badge/skill-d97757?style=flat-square"><br>
   Eleven free Claude skills that take a startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and investor outreach.<br>
   🏷 `fundraising` `pitch-deck` `startup` `claude-skills`
+
+- **[TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Free calculator for TikTok Shop US referral fees, creator commission, payout, profit and break-even price, no sign-up.<br>
+  🏷 `tiktok-shop` `calculator` `ecommerce` `fees`<br>
+  💰 free
