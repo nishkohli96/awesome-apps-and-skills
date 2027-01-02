@@ -61,6 +61,11 @@ _Research, data analysis, prediction and knowledge-base tooling._
   🏷 `ai-search` `answer-engine` `generative-ui` `self-hosted`<br>
   🔗 [demo](https://chat.morphic.sh)
 
+- **[PodAnswer](https://podanswer.com)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Podcast answer engine that turns episode transcripts into answer pages, each quote timestamped back to the audio and credited to the show.<br>
+  🏷 `podcasts` `answer-engine` `transcripts` `discovery`<br>
+  💰 freemium
+
 - **[QuestionPunk](https://www.questionpunk.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Run surveys and AI-moderated voice or chat interviews, then compare responses across groups.<br>
   🏷 `surveys` `user-interviews` `market-research` `ai-interviews`<br>
