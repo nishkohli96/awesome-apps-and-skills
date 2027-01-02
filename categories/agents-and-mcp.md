@@ -186,6 +186,11 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `macos` `network-diagnostics` `cli`<br>
   💰 free
 
+- **[MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Local Go stdio MCP server (`find_vps_plans`) querying EU KVM NVMe VPS specs and 1/3/6/12-month USD pricing from `motsell.com/catalog.json` with no API key.<br>
+  🏷 `mcp` `vps` `hosting` `go`<br>
+  💰 free
+
 - **[PlaceCall](https://github.com/voygr-tech/placecall)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Lets an AI agent phone US businesses to book, ask questions or get quotes, and returns the call outcome, transcript and recording.<br>
   🏷 `mcp` `phone-calls` `voice-agents` `ai-agents`<br>
