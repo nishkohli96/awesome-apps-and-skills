@@ -1,6 +1,6 @@
 # 🎨 Design & Frontend
 
-_Design inspiration, design and prototyping tools, motion, and frontend skills._
+_Design inspiration, design resources, design and prototyping tools, motion, and frontend skills._
 
 ## Design Inspiration
 
@@ -22,6 +22,13 @@ _Design inspiration, design and prototyping tools, motion, and frontend skills._
 - **[Mobbin](https://mobbin.com/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
   Searchable library of real mobile and web app screens and user flows for UI and UX design reference.<br>
   🏷 `design-inspiration` `ui-patterns` `user-flows` `mobile-design`<br>
+  💰 freemium
+
+## Design Resources
+
+- **[File For Freelance](https://freedl.pages.dev/)** <img align="absmiddle" alt="website" src="https://img.shields.io/badge/website-218bff?style=flat-square"><br>
+  Free downloads of design elements, templates, freeware and code (small number of premium items).<br>
+  🏷 `design` `templates` `downloads`<br>
   💰 freemium
 
 ## Design & Prototyping Tools
