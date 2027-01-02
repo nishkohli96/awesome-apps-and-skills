@@ -12,10 +12,11 @@
   <b>⭐ Star this repo to keep it close</b>
 </p>
 <p align="center">
-  🌐 <a href="https://awesome-apps-and-skills.vercel.app/">Browse the website</a> ·
+  🌐 <a href="https://awesome-apps-and-skills.nishkohli.in/">Browse the website</a> ·
   🤝 <a href="CONTRIBUTING.md">Contribute</a> ·
   ➕ <a href="https://github.com/nishkohli96/awesome-apps-and-skills/compare">Add a resource (open a PR)</a> ·
-  ❤️ <a href="https://github.com/sponsors/nishkohli96">Sponsor</a>
+  ❤️ <a href="https://github.com/sponsors/nishkohli96">Sponsor</a> ·
+  💼 <a href="#open-to-work">Open to work</a>
 </p>
 
 <p align="center">
@@ -30,9 +31,7 @@
 </p>
 
 <p align="center">
-  <video src="https://github.com/nishkohli96/awesome-apps-and-skills/raw/main/assets/promo.mp4" controls muted width="860">
-    Your browser can't play this video. <a href="assets/promo.mp4">Watch the 30s promo</a>.
-  </video>
+  <a href="https://github.com/nishkohli96/awesome-apps-and-skills/blob/main/assets/promo.mp4"><img src="https://raw.githubusercontent.com/nishkohli96/awesome-apps-and-skills/main/assets/promo.gif" alt="30 second promo of Awesome Apps &amp; Skills. Click to watch the full video." width="640" /></a>
 </p>
 
 Each entry has a colored type badge:
@@ -41,19 +40,23 @@ Each entry has a colored type badge:
 
 ## Categories
 
-- 💻 [Coding](categories/coding.md) – Skills, MCP servers, apps and starter templates for writing, reviewing, testing and shipping code.
-- ✍️ [Writing & Editing](categories/writing-and-editing.md) – Tools and apps for drafting, editing and publishing text.
+- 💻 [Coding](categories/coding.md) – Skills, MCP servers, apps, browser developer utilities and starter templates for writing, reviewing, testing and shipping code.
+- ✍️ [Writing & Editing](categories/writing-and-editing.md) – Tools and apps for drafting, editing, translating and publishing text.
 - 📄 [Documents & Files](categories/documents-and-files.md) – Create, edit, store and share documents, slides, PDFs and files.
 - 🎬 [Media](categories/media.md) – Tools for creating, editing, downloading and playing video, audio, images and 3D.
 - 📣 [Marketing & SEO](categories/marketing-and-seo.md) – Tools and skills for SEO audits, content strategy and growth.
-- 💼 [Business](categories/business.md) – Customer support, data, analytics, email delivery and operations tools for running a business.
+- 💼 [Business](categories/business.md) – Customer support, CRM, data, analytics, email delivery, payments and operations tools for running a business.
 - 🔎 [Research & Knowledge](categories/research-and-knowledge.md) – Research, data analysis, prediction and knowledge-base tooling.
 - 🎨 [Design & Frontend](categories/design-and-frontend.md) – Design inspiration, design and prototyping tools, motion, and frontend skills.
 - ⚙️ [Automation & DevOps](categories/automation-and-devops.md) – CI/CD, scheduling, and workflow automation.
 - 📈 [Career & Productivity](categories/career-and-productivity.md) – Resume, job search and personal productivity resources.
 - 🤖 [Agents & MCP](categories/agents-and-mcp.md) – MCP servers, agent frameworks and plugins, plus agent memory, local model runtimes, LLM gateways and APIs, web data tools, and publishing and hosting tools for agents.
-- 🔒 [Security & Privacy](categories/security-and-privacy.md) – Password managers, privacy tools and security testing.
+- 🔒 [Security & Privacy](categories/security-and-privacy.md) – Password managers, offline signing, privacy tools and security testing.
 - 🎓 [Learning](categories/learning.md) – Guides, books, courses, learning tools, newsletters and channels worth following.
+
+## Open to work
+
+I am [Nishant](https://www.nishkohli.in/), the author of this list is looking for new paid opportunities. If you're a contributor or maintainer here and your team has an opening where I could help, reach out via: [LinkedIn](https://www.linkedin.com/in/nishkohli96/) or [Email](mailto:nishantkohli96@gmail.com).
 
 ## Add a resource with AI
 
