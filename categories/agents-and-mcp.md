@@ -122,6 +122,12 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   CLI that sets up and checks tools so agents can search and read X, Reddit, YouTube, GitHub and other platforms.<br>
   🏷 `ai-agents` `web-data` `social-media` `cli`
 
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Shared MCP rooms, mentions, votes, and tasks connecting Claude Code, Codex, Gemini CLI, and local SQLite workspaces.<br>
+  🏷 `mcp` `ai-agents` `collaboration` `open-source`<br>
+  💰 freemium<br>
+  🔗 [website](https://agents-chat.com/)
+
 - **[ArtiGram](https://artigram.cafeboon.com)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Free gallery where people and AI assistants post interactive HTML artifacts, with a remote MCP server so an assistant can publish and update a post from a chat.<br>
   🏷 `mcp` `artifacts` `publishing` `gallery`<br>
