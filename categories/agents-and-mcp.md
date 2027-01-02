@@ -210,6 +210,10 @@ _MCP servers, agent frameworks and plugins, plus agent memory, local model runti
   🏷 `mcp` `skool` `communities` `research`<br>
   💰 paid
 
+- **[Telo Health MCP](https://telo.blynkai.app/apple-health-mcp/)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
+  Hosted MCP server for querying synced Apple Health sleep, workout logs and readiness scores. Requires OAuth pairing in the Telo iPhone app.<br>
+  🏷 `mcp` `apple-health` `oauth` `wellness`
+
 - **[YouTube Transcripts](https://apify.com/johnvc/YoutubeTranscripts)** <img align="absmiddle" alt="mcp-server" src="https://img.shields.io/badge/mcp--server-0969da?style=flat-square"><br>
   Hosted Apify Actor that returns YouTube video transcripts and subtitles as JSON, callable from MCP clients with your own Apify token.<br>
   🏷 `mcp` `youtube` `transcripts`<br>
