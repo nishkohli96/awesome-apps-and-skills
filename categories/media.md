@@ -268,6 +268,11 @@ _Tools for creating, editing, downloading and playing video, audio, images and 3
   Offline Windows app that clones your appearance and voice into an AI avatar, then drives it with text or audio to produce lip-synced talking videos.<br>
   🏷 `digital-human` `avatar` `voice-cloning` `lip-sync` `offline`
 
+- **[GenPlenty](https://genplenty.com/)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
+  Animate a still image with camera directions and compare estimated credit costs before rendering.<br>
+  🏷 `image-to-video` `ai-video` `text-to-image`<br>
+  💰 paid
+
 - **[GrokVideo Studio](https://grokvideogenerator.dev)** <img align="absmiddle" alt="web-tool" src="https://img.shields.io/badge/web--tool-4f46e5?style=flat-square"><br>
   Independent text/image-to-video via the Grok Imagine API (not affiliated with xAI or X); free trial credits.<br>
   🏷 `ai-video` `text-to-video` `image-to-video`<br>
